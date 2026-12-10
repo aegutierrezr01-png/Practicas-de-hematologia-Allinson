@@ -111,14 +111,14 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Nombre y apellidos:** Allison Gutiérrez Rodríguez
 - **Fecha real de realización:** [dd/mm/aaaa]
 - **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Caso elegido:** [A / B / C / D; solo uno]
-- **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal:** Cálculo de los índices eritrocitarios e interpretación de los resultados del caso A.
+- **Modalidad realmente realizada:** Documental, mediante la resolución de un hemograma con datos ficticios.
+- **Caso elegido:** A
+- **Código o descripción del material/dataset:** Caso ficticio A de la práctica P12.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -128,13 +128,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Calculadora básica, si se utiliza; de lo contrario, «No aplica»] |
+| Instrumental | Calculadora básica para realizar los cálculos. |
 | Equipos | No aplica; actividad documental sin analizador ni muestra. |
-| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
+| Reactivos/materiales | Tabla de datos del caso A y cuaderno de prácticas en formato digital. No se necesitan reactivos. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| Papel usado, si se desecha | [Urbanos o asimilables a los urbanos / No aplica si se conserva] |
+| Papel usado, si se desecha | Urbanos o asimilables a los urbanos. Se depositaría en el contenedor correspondiente al papel según las normas del centro. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -144,22 +144,22 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
+| Cálculos (si procede) | He elegido el caso A. Los resultados obtenidos son VCM = 77,8 fL; HCM = 22,2 pg; CHCM = 285,7 g/L y RDW-CV = 19,0 %. |
 | Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
-| Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
+| Características del producto o resultado final | Los resultados presentan un patrón microcítico e hipocrómico, con un RDW-CV elevado. Estos datos permiten orientar el estudio, pero no determinar la causa de la alteración. |
 
 ### Caso A
 
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,60 × 10¹²/L |
-| Hb |  |  |  | 80 g/L |
-| Hct |  |  |  | 28 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
-| RDW-CV |  |  |  |  |
+| RBC | Recuento de eritrocitos | Número de hematíes presentes por litro de sangre. | Dato facilitado/no se calcula. | 3,60 × 10¹²/L |
+| Hb | Hemoglobina | Concentración de hemoglobina presente en la sangre. | Dato facilitado/no se calcula. | 80 g/L |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los hematíes. | Dato facilitado/no se calcula. | 28 % |
+| VCM | Volumen corpuscular medio | Indica el volumen medio de los hematíes. | VCM (fL) = Hct (%) × 10 / RBC (10¹²/L) = 28 × 10 / 3,60 | 77,8 fL |
+| HCM | Hemoglobina corpuscular media | Indica la cantidad media de hemoglobina que contiene cada hematíe. | HCM (pg) = Hb (g/L) / RBC (10¹²/L) = 80 / 3,60 | 22,2 pg |
+| CHCM | Concentración de hemoglobina corpuscular media | Indica la concentración media de hemoglobina en el volumen ocupado por los hematíes. | CHCM (g/L) = Hb (g/L) × 100 / Hct (%) = 80 × 100 / 28 | 285,7 g/L |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios | Mide la dispersión de los volúmenes de los hematíes respecto a su valor medio. | Dato facilitado/no se calcula. | 14,8 fL |
+| RDW-CV | Amplitud de distribución eritrocitaria (coeficiente de variación) | Indica la variación relativa del tamaño de los hematíes. | RDW-CV (%) = DE_VCM (fL) / VCM (fL) × 100 = 14,8 / 77,8 × 100 | 19,0 % |
 
 ### Caso B
 
@@ -208,19 +208,33 @@ La actividad es documental y no requiere fotografías de muestras, equipos ni pr
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias en los cálculos. | Posible confusión entre las unidades de hemoglobina en g/L y g/dL. | Comprobar las unidades antes de aplicar las fórmulas y redondear los resultados a una cifra decimal. | No. Los resultados son coherentes con los datos facilitados. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
 
-[Escribe aquí tu interpretación técnica.]
+**Datos facilitados:** RBC de 3,60 × 10¹²/L, hemoglobina de 80 g/L, hematocrito del 28 % y DE_VCM de 14,8 fL.
+
+**Resultados calculados:** VCM de 77,8 fL, HCM de 22,2 pg, CHCM de 285,7 g/L y RDW-CV del 19,0 %.
+
+**Interpretación:** Al comparar los resultados con los valores de referencia, el VCM está por debajo de 80 fL, lo que indica microcitosis. La CHCM es inferior a 300 g/L, por lo que también presenta hipocromía. El RDW-CV supera el intervalo didáctico de 11,5–15,7 %, lo que indica una mayor variación en el tamaño de los hematíes, conocida como anisocitosis.
+
+La hemoglobina de 80 g/L está por debajo de los límites habituales en adultos (120 g/L en mujeres no embarazadas y 130 g/L en hombres). El hematocrito del 28 % y el recuento de hematíes también son bajos respecto a los intervalos adultos habituales.
+
+En conjunto, los resultados son compatibles con un patrón de anemia microcítica e hipocrómica. Entre las posibles causas se encuentran la anemia ferropénica, la talasemia y algunas anemias asociadas a enfermedades crónicas. Para diferenciarlas sería necesario realizar pruebas complementarias, como la determinación de ferritina, la saturación de transferrina y el estudio de hemoglobinas.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿Has alcanzado el objetivo de calcular e interpretar el hemograma de serie roja del caso elegido? Justifica tu valoración a partir del patrón identificado, menciona patologías o causas que pueden cursar con él y explica por qué el hemograma aislado no permite establecer un diagnóstico.
 
-[Escribe aquí tu conclusión.]
+Sí, he alcanzado el objetivo de esta práctica, ya que he calculado los cuatro índices eritrocitarios del caso A y he podido interpretar los resultados obtenidos.
+
+El VCM y la CHCM disminuidos, junto con la hemoglobina baja y el RDW-CV elevado, indican un patrón de anemia microcítica e hipocrómica con variación en el tamaño de los hematíes.
+
+Este patrón podría estar relacionado con una anemia ferropénica, causada por una falta de hierro, aunque también puede aparecer en las talasemias o en algunas anemias asociadas a enfermedades crónicas.
+
+Con esta práctica he comprendido la importancia de interpretar los parámetros del hemograma en conjunto y no de forma aislada. Aunque los resultados permiten orientar hacia una posible causa, no son suficientes para establecer un diagnóstico, ya que sería necesario conocer la edad, el sexo, los antecedentes clínicos, el recuento de reticulocitos, la morfología de los hematíes y los resultados de otras pruebas complementarias.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -228,19 +242,19 @@ Responde individualmente a partir del caso que elegiste.
 
 **1. Cálculo:** ¿Qué comprobación te ayudó a detectar un posible error de unidades o de sustitución?
 
-   [Respuesta del alumnado]
+   Comprobé la relación entre el recuento de hematíes, el VCM y el hematocrito mediante la fórmula Hct (%) = RBC (10¹²/L) × VCM (fL) / 10. Al sustituir los valores, obtuve 3,60 × 77,8 / 10 = 28,0 %, que coincide con el hematocrito facilitado. También comprobé que la hemoglobina estaba expresada en g/L para utilizar correctamente las fórmulas.
 
 **2. Pruebas complementarias:** ¿Qué dato o prueba diagnóstica adicional tendría más valor para distinguir las causas que propusiste y por qué?
 
-   [Respuesta del alumnado]
+   Considero que la ferritina sérica sería una de las pruebas más útiles, porque permite valorar las reservas de hierro del organismo. Una ferritina baja orientaría hacia una anemia ferropénica. También sería útil determinar la saturación de transferrina y, si se sospecha una talasemia, realizar un estudio de hemoglobinas para valorar la HbA2. Hay que tener en cuenta que la ferritina puede aumentar cuando existe inflamación.
 
 **3. Extensión de sangre periférica:** ¿En tu caso concreto, sería de utilidad realizar una extensión, tinción y observación al microscopio? ¿Por qué?
 
-   [Respuesta del alumnado]
+   Sí, porque permitiría observar directamente la morfología de los hematíes y comprobar si presentan un tamaño reducido, una mayor palidez central y diferencias de tamaño entre ellos. También ayudaría a identificar otras alteraciones, como los eliptocitos o las células en diana, que podrían orientar hacia distintas causas de anemia. La observación microscópica complementaría los resultados del hemograma.
 
 **4. Parámetros:** ¿Qué dos parámetros de los anteriores consideras más importantes en el estudio de las anemias? ¿Por qué?
 
-   [Respuesta del alumnado]
+   Considero que la hemoglobina y el VCM son dos de los parámetros más importantes. La hemoglobina permite identificar si existe anemia y valorar su intensidad, mientras que el VCM permite clasificarla en microcítica, normocítica o macrocítica según el tamaño medio de los hematíes. Ambos parámetros ayudan a orientar las pruebas que se deben realizar posteriormente.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -250,11 +264,11 @@ Responde individualmente a partir del caso que elegiste.
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD4 / RA03 / CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
 | Agrupamiento | Individual; una sola tabla de caso. |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Modalidad y origen de evidencia | Documental, a partir de los datos ficticios del caso A facilitados por el profesor. |
+| Materiales, equipo o fuente usados | Tabla del caso A, cálculos matemáticos y referencias técnicas incluidas en la práctica. |
+| Controles | Comprobación de las unidades, aplicación de las fórmulas, redondeo a una cifra decimal y verificación del hematocrito mediante RBC y VCM. |
+| Resultado | VCM de 77,8 fL, HCM de 22,2 pg, CHCM de 285,7 g/L y RDW-CV del 19,0 %. |
+| Interpretación | Patrón compatible con anemia microcítica e hipocrómica, con RDW-CV elevado. |
+| Incidencias y acciones | No se detectaron incidencias en los cálculos. Se comprobaron las unidades y la coherencia de los resultados. |
+| Ruta de residuos | No aplica a la resolución digital. Si se desecha papel, se gestiona como residuo urbano o asimilable a urbano. |
+| Estado de entrega | Borrador |
