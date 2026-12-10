@@ -103,13 +103,13 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** Allinson Elisama Gutiérrez Rodríguez 
-- **Fecha real de realización:** 01/09/2026
+- **Nombre y apellidos:** Allinson Elisama Gutiérrez Rodríguez
+- **Fecha real de realización:** 01/10/2026
 - **Grupo:** 3
-- **Pareja de trabajo, si procede:** Natalia,Allinson,Cristina
-- **Rol o tarea principal:** osmosis de patatas
-- **Modalidad realmente realizada:** Simulación/ 
-- **Código o descripción del material/dataset:** 
+- **Pareja de trabajo, si procede:** Natalia, Allinson y Cristina.
+- **Rol o tarea principal:** Participación en la preparación de las muestras de patata, realización de la práctica y registro de los resultados.
+- **Modalidad realmente realizada:** Práctica real en grupo.
+- **Código o descripción del material/dataset:** P01. Porciones de patata cruda sumergidas en agua destilada y en una disolución de NaCl al 5 %, con registro de las masas iniciales y finales.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -117,17 +117,17 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad asignada |real autorizada  |
-| PNT, fuente o material docente consultado | PNT ( procedimiento de evaluacion osmótica|
-| Equipo/material realmente utilizado | [balanza de precisión,vaso de precipitado de 250m,probeta graduada, bisturí, resgla, pinzas, papel absorbente, patata,agua destilada y NaCI|
-| Medidas de seguridad aplicadas | uso de bata de laboratorio, manejo con precaución de material cortante y correcto desecho de residuos biológicos y soluciones químicas|
-| Condición de los datos : real| [Completa] |
+| Autorización o modalidad asignada | Práctica real autorizada. |
+| PNT, fuente o material docente consultado | Procedimiento de ósmosis en patata facilitado por el profesor. |
+| Equipo/material realmente utilizado | Balanza de precisión, vasos de precipitados de 250 mL, probeta graduada, bisturí, regla, pinzas, papel absorbente, patata, agua destilada y NaCl. |
+| Medidas de seguridad aplicadas | Uso de bata de laboratorio, manejo cuidadoso del material cortante y eliminación de los residuos según las indicaciones del profesor. |
+| Condición de los datos : real| Datos obtenidos durante la práctica en grupo mediante las pesadas y las anotaciones realizadas. |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[se espera que las porciones de patata sumergidas en la solución hipertonica reduzca su masa y volumen debido a la salida de agaua por ósmosis.Por lo contrario, en el medio hipotonico de agua destialada, se espera que mantengan o incremente su turgencia al absorber agua a favor del gradiente osmótico
+Esperaba que las porciones de patata sumergidas en la disolución de NaCl al 5 % perdieran masa debido a la salida de agua de sus células por ósmosis. Por el contrario, esperaba que las porciones sumergidas en agua destilada aumentaran su masa y turgencia debido a la entrada de agua en las células.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -135,22 +135,22 @@ Indica qué esperas observar o resolver. Si trabajas con datos simulados o docum
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Identificación y procedencia | rotulado de vasos y muestras(hiper/hipo) | Sí | permite diferenciar la solución salina del agua destilada|
-| Material, imagen o datos legibles | tomas fotográficas y anotaciones de pesaje legible| Sí| mediciones en la balanza y valores porcentuales claros|
-| Gestión de residuos generados | desecho de la masa vegetal y aclarado de vasos | Sí  | manejo higienico y correcto del material de vidrio |
+| Identificación y procedencia | Rotulado de los vasos y diferenciación de las muestras del medio hipertónico e hipotónico. | Sí | Nos permitió identificar cada medio y evitar confusiones entre las muestras. |
+| Material, imagen o datos legibles | Fotografías de la práctica y anotaciones de las masas iniciales y finales. | Sí | Los valores registrados permiten realizar los cálculos y comparar los resultados de ambos medios. |
+| Gestión de residuos generados | Eliminación de los restos de patata y limpieza de los vasos de precipitados. | Sí | Permite mantener el material y la zona de trabajo limpios. |
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Comentario |
 |---|---|---|
-| masa inical y masa final ( HIPER- NaCI) | Mi=14,65g  mf=10,62g| muestra expuesta a medio hipertonico salino, perdida neta del 27,51% de su masa por flujo de agua saliente|
-| masa inicial  y final(HIPO-H2O)|mi:15,93g mf:13,86g | masa expuesta a agua destilada.disminucion de masa del 12,99%|
+| Masa inicial y masa final (HIPER - NaCl) | Mi = 14,65 g. Mf = 10,62 g. Variación = [(10,62 − 14,65) / 14,65] × 100 = −27,51 %. | La patata perdió 4,03 g de masa. El resultado coincide con lo esperado en un medio hipertónico. |
+| Masa inicial y final (HIPO - H2O) | Mi = 15,93 g. Mf = 13,86 g. Variación = [(13,86 − 15,93) / 15,93] × 100 = −12,99 %. | La patata perdió 2,07 g de masa. Aunque la pérdida fue menor, no coincide con el aumento de masa que esperábamos en un medio hipotónico. |
 
 ### 9.3 Resultado principal
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
 
-Se confirmó el fenómeno osmótico. la perdida de peso fue mas pronunciada e la solución hipertonica  que en el emdio hipotónico. La deshidratación de los tejidos vegetales varió según la concentracion osmolar externa
+Durante la práctica observamos que las porciones de patata perdieron masa en ambos medios, aunque la pérdida fue mayor en la disolución de NaCl al 5 %. En el medio hipertónico obtuvimos una disminución del 27,51 % y en el hipotónico del 12,99 %. Los resultados proceden de las masas registradas durante nuestra práctica en grupo. La hipótesis inicial se cumplió en el medio hipertónico, pero no en el hipotónico.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -161,7 +161,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_01_preparacion_medios.jpg`
 - **Texto alternativo:** Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.
 - **Pie de foto:** Preparación de 100 mL de disolución de NaCl al 5 % (m/v) y rotulado de ambos medios: agua destilada (hipotónico) y NaCl (hipertónico).
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Fotografía propia de la práctica en grupo. Se documenta la preparación del material y de los medios utilizados para realizar la comparación.
 
 ![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/<img width="1600" height="1143" alt="image" src="https://github.com/user-attachments/assets/12080a01-1f6b-4622-a07c-3c2b7d805d53" />
 )
@@ -173,7 +173,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_02_corte_porciones.jpg`
 - **Texto alternativo:** Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.
 - **Pie de foto:** Corte con bisturí o cuchilla y regla de seis porciones de patata sin piel, con dimensiones aproximadas de 3 × 3 × 0,8 cm.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Evidencia de la preparación de las porciones de patata. Es importante que tengan unas dimensiones similares para poder comparar los cambios de masa en ambos medios.
 
 ![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/<img width="1600" height="549" alt="image" src="https://github.com/user-attachments/assets/0628d8ea-0cdf-4975-8916-e1232fec5eb8" />
 
@@ -185,7 +185,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_03_pesada_inmersion.jpg`
 - **Texto alternativo:** Pesada inicial de los grupos de patata e inmersión separada en cada medio.
 - **Pie de foto:** Registro de la masa inicial de cada grupo y colocación de tres porciones en cada recipiente, cubiertas por el medio correspondiente.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** No aplica. No he podido recuperar la fotografía de esta fase, pero conservo las anotaciones de las masas iniciales: 14,65 g para el medio hipertónico y 15,93 g para el medio hipotónico.
 
 ![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01
 )
@@ -197,7 +197,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_04_retirada_pesada_final.jpg`
 - **Texto alternativo:** Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Registro de las masas finales de nuestra práctica. Obtuvimos 10,62 g en el medio hipertónico y 13,86 g en el medio hipotónico. Estos valores se conservan en las anotaciones del grupo.
 
 ![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb5358b7-7562-40f4-bb7c-7a103fbbf1a3" />
 
@@ -209,7 +209,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_05_comparacion_resultados.jpg`
 - **Texto alternativo:** Comparación final de las porciones y de las masas iniciales y finales en ambos medios.
 - **Pie de foto:** Comparación de los grupos tras la inmersión y de sus masas iniciales y finales; anota el cambio observado sin extrapolarlo fuera del modelo vegetal.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** Comparación de los resultados a partir de nuestras anotaciones. La pérdida de masa fue mayor en las porciones sumergidas en la disolución de NaCl al 5 % que en las sumergidas en agua destilada.
 
 ![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/79a7c049-55d8-4cc0-80f5-20b6937263a1" />
 
@@ -221,19 +221,25 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-|  «No se detectaron incidencias»| No se ha detectado incidencias | Ninguna| No|
+| No se detectaron incidencias durante el procedimiento, aunque la patata del medio hipotónico perdió masa en lugar de ganarla. | Podría estar relacionado con diferencias en el secado superficial o en las características de las porciones de patata. | Como medida de mejora, repetiría la práctica prestando especial atención al secado, las dimensiones de las porciones y las pesadas. | El resultado del medio hipotónico no coincidió con lo esperado, aunque no podemos determinar la causa exacta. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta el cambio de masa observado en patata mediante la ósmosis y la tonicidad de los medios hipotónico e hipertónico. Explica qué patrón respaldan los datos, usa los controles y evidencias, y reconoce que el tejido vegetal es solo un modelo conceptual. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-La membrana celular vegetal actua como una barrera semipermiable.Al introducir el tejido ceular de la patata en un medio hipertónico,  el potencial hídrico externo es menor que el intracelular, provocando un flujo osmótico hacia el exterior para igualar las concentraciones, lo que resulta la perdida de la masa.En el vaso hipotónico,  aunque se esperabaun incremento por entrada de agua, la perdida es menor, se atribuye a procesos de difusión de soluto citplasmaticos o a la saturacion previa del tejido
+La membrana celular permite el paso de agua por ósmosis. En el medio hipertónico, la concentración de solutos es mayor en el exterior de las células de la patata, por lo que el agua tiende a salir de ellas. Esto explica la disminución de masa del 27,51 % que obtuvimos.
+
+En el medio hipotónico esperaba que la patata absorbiera agua y aumentara su masa. Sin embargo, obtuvimos una disminución del 12,99 %. Este resultado podría estar relacionado con algún factor del procedimiento, como el secado superficial de las muestras, pero no podemos asegurar cuál fue la causa.
+
+El rotulado de los vasos y el registro de las pesadas nos permitieron diferenciar y comparar los resultados. Esta práctica nos ayuda a comprender la ósmosis mediante un modelo vegetal, aunque no podemos aplicar directamente estos resultados a los eritrocitos, ya que las células vegetales tienen pared celular y los eritrocitos no.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-Alcanzó el objetivo experimental al desmostrar el comportamiento osmótico la patata bajo diferentes conciones de tonicidad. Las variaciones de la masa registrada respaldan la perdida de volumen por plasmólisis en medios con mayor concentración salina
+Con esta práctica he podido comprender mejor cómo influye la concentración de solutos en el movimiento del agua a través de la membrana celular. Los resultados obtenidos muestran que la patata perdió más masa en el medio hipertónico que en el hipotónico.
+
+Aunque el resultado del agua destilada no fue el esperado, la comparación de las masas nos permitió entender la importancia de controlar las condiciones del procedimiento. Una de las limitaciones es que no he podido recuperar todas las fotografías de la práctica. Además, al tratarse de un modelo vegetal, los resultados no se pueden trasladar directamente a las células sanguíneas.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -241,19 +247,19 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué parte del procedimiento te ha resultado más compleja y cómo lo solucionaste o afrontaste?
 
-   La etapa más compleja fue sacar las patatas del vaso deprecipitado y posteriormente secarlas, para evitar variaciones en la balanza por agua libre en las superficie 
+   La parte que me resultó más complicada fue retirar las porciones de patata de los vasos de precipitados y secarlas antes de pesarlas. Había que retirar el exceso de líquido de la superficie sin presionar demasiado las muestras, ya que esto podía alterar el resultado de la pesada.
 
 **2. Interpretación:** ¿Qué ha ocurrido en la patata tras 24 horas en las diferentes soluciones? ¿Por qué?
 
-   En la solución (hipotonica), la patata perdió agua provocabdo una disminución marcada de peso y ablandamiento del tejido por pérdida de turgencia en el agua destilada, el flujo hídrico hacia afuera fue significativamente menor
+   En la disolución hipertónica de NaCl al 5 %, la patata perdió masa debido a la salida de agua de sus células por ósmosis. En el agua destilada esperaba que aumentara su masa por la entrada de agua, pero también disminuyó, aunque en menor proporción. Este último resultado no coincide con lo esperado y podría estar relacionado con algún factor del procedimiento.
 
 **3. Conclusiones:**
 
-   la diferencia de gradiente osmótico dictó la dirección de transporte pasivo del agua a través de las membranas biológicas 
+   He aprendido que la diferencia de concentración entre el interior y el exterior de las células influye en el movimiento del agua por ósmosis. También he comprendido la importancia de realizar correctamente las pesadas y mantener las mismas condiciones para poder comparar los resultados.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica se basa en el mismo principio? Justifica o explica tu respuesta.
 
-En hematología, este fenómeno es análogo a las ragilidad osmotica a las fragilidad eritrocitaria a a las respuesta de los gloculos rojos ante medios hipertonicos ( crenación) o hipotónicos ( hemólisis).
+Una técnica hematológica que se basa en este principio es la prueba de fragilidad osmótica eritrocitaria. Consiste en estudiar la resistencia de los eritrocitos a la hemólisis cuando se exponen a disoluciones salinas de diferentes concentraciones. En un medio hipotónico, el agua entra en los eritrocitos, haciendo que aumenten de volumen hasta que pueden romperse. En un medio hipertónico, los eritrocitos pierden agua y se encogen, produciéndose la crenación.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -262,12 +268,12 @@ En hematología, este fenómeno es análogo a las ragilidad osmotica a las fragi
 | Identificador de práctica | `P01` |
 | Fecha | 01/10/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.c` |
-| Agrupamiento | grupo(Natalia, Allinson,Cristina) |
-| Modalidad y origen de evidencia | simulada(fotografías y pesajes directos)|
-| Materiales, equipo o fuente usados | [probeta graduada,vasos deprecipitados,patata,NaCI,regla, agua destilada |
-| Controles | Rotulado e Identificación de vasos HIPO Y HIPER|
-| Resultado | Variación de masa: -27,51%(HIPER) Y -12,99%( HIPO)|
-| Interpretación | Ver apartado 12|
-| Incidencias y acciones | [ver apartado 11] |
-| Ruta de residuos | [Eliminación de materiales en sus contenedores correspondientes y aclarado del material|
-| Estado de entrega / Entregado/ pendiente de revisión /
+| Agrupamiento | Grupo formado por Natalia, Allinson y Cristina. |
+| Modalidad y origen de evidencia | Práctica real en grupo, fotografías propias y anotaciones de las pesadas. |
+| Materiales, equipo o fuente usados | Balanza de precisión, probeta graduada, vasos de precipitados, patata, NaCl, regla, bisturí, pinzas, papel absorbente y agua destilada. |
+| Controles | Rotulado e identificación de los vasos correspondientes al medio hipotónico e hipertónico y registro de las masas. |
+| Resultado | Variación de masa: −27,51 % en el medio hipertónico y −12,99 % en el medio hipotónico. |
+| Interpretación | Ver apartado 12. |
+| Incidencias y acciones | Ver apartado 11. |
+| Ruta de residuos | Eliminación de los restos vegetales y las disoluciones según las indicaciones del profesor, seguida de la limpieza del material utilizado. |
+| Estado de entrega | Pendiente de revisión. |
