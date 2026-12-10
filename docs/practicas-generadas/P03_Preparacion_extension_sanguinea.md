@@ -150,7 +150,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 1 — Materiales y preparación inicial
 
-- **Archivo previsto:** `../assets/P03/P03_01_preparacion.jpg`
+- **Archivo previsto:** `../assets/P03/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/060fdb46-816f-4d24-85ab-f6e7b8fdb55d" />
+
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
 - **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -159,7 +160,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 2 — Portaobjetos correctamente rotulado
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_02_identificacion.jpg`
+- **Archivo previsto para el alumnado:** `../assets/P03/<img width="949" height="1600" alt="image" src="https://github.com/user-attachments/assets/35b8b64f-28ca-45e1-81e2-8bcf9f3843b3" />
+
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
 - **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -168,7 +170,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 3 — Gota de sangre en el portaobjetos
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_03_gota_porta.jpg`
+- **Archivo previsto para el alumnado:** `../assets/P03/<img width="1600" height="1202" alt="image" src="https://github.com/user-attachments/assets/88908400-de1f-45d1-948a-c9aca6963e02" />
+
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
 - **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -177,7 +180,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 4 — Colocación y angulación del extensor
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_04_angulacion_extensor.jpg`
+- **Archivo previsto para el alumnado:** `../assets/P03/<img width="1320" height="1170" alt="image" src="https://github.com/user-attachments/assets/9adbd672-359c-42f0-887b-ca2aff83b984" />
+
 - **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
 - **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
@@ -186,7 +190,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 5 — Extensión final obtenida
 
-- **Archivo previsto para el alumnado:** `../assets/P03/P03_05_extension_final.jpg`
+- **Archivo previsto para el alumnado:** `../assets/P03/<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a9150e4-1d12-4597-bcdd-7d830fcaf5c5" />
+
 - **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
 - **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
