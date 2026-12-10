@@ -114,7 +114,7 @@ Consulta de las referencias enlazadas: **12/10/2026**. No se ha identificado un 
 - **Pareja de trabajo, si procede:** Trabajo individual.
 - **Rol o tarea principal:** Preparé el material, rotulé el portaobjetos, realicé la extensión sanguínea y observé el resultado obtenido.
 - **Modalidad realmente realizada:** Realización individual de una extensión sanguínea mediante la técnica en cuña.
-- **Origen y código docente de la muestra:** 
+- **Origen y código docente de la muestra:** E001026048662
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -259,4 +259,4 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 | Interpretación | La extensión permite valorar la distribución macroscópica de la sangre, aunque se puede mejorar su uniformidad y el borde de pluma. |
 | Incidencias y acciones | Pequeño resto de sangre en la zona inicial. Como mejora, utilizar una gota más pequeña y mantener un movimiento uniforme. |
 | Ruta de residuos | Separación de residuos urbanos, punzocortantes y biológicos según las instrucciones del centro. |
-| Estado de entrega | Borrador |
+| Estado de entrega | pendiente de corregir|
