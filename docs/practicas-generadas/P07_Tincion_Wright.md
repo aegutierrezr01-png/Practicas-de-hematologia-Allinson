@@ -102,8 +102,8 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Allison Gutiérrez Rodríguez
-- **Fecha real de realización:** 
-- **Grupo:** 
+- **Fecha real de realización:** 01/12/2026.
+- **Grupo:** Grupo 1.
 - **Pareja de trabajo, si procede:** Trabajo en grupo, con tinción individual.
 - **Rol o tarea principal:** Realicé mi propia extensión sanguínea, apliqué la tinción de Wright y observé las células sanguíneas al microscopio.
 - **Modalidad realmente realizada:** Tinción real realizada en el laboratorio. Compartimos los materiales en grupo, pero cada una realizó su tinción de forma individual.
@@ -341,7 +341,7 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P07` |
-| Fecha |  |
+| Fecha | 01/12/2026. |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento | Trabajo en grupo con realización individual de la tinción. |
 | Modalidad y origen de evidencia | Tinción real de sangre capilar propia y fotografías de la práctica. |
@@ -351,4 +351,4 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 | Interpretación | La tinción de Wright permite diferenciar las células sanguíneas según sus características morfológicas y su coloración. |
 | Incidencias y acciones | Selección de una zona adecuada de la extensión para facilitar la observación microscópica. |
 | Ruta de residuos | Separación de residuos biológicos, punzocortantes y químicos en sus respectivos recipientes. |
-| Estado de entrega | Borrador |
+| Estado de entrega | Pendiente de resvisar |
