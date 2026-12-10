@@ -112,8 +112,8 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Allison Gutiérrez Rodríguez
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
+- **Fecha real de realización:** 24/11/2026
+- **Grupo:** Grupo 1
 - **Pareja de trabajo, si procede:** Trabajo individual
 - **Rol o tarea principal:** Cálculo de los índices eritrocitarios e interpretación de los resultados del caso A.
 - **Modalidad realmente realizada:** Documental, mediante la resolución de un hemograma con datos ficticios.
@@ -261,7 +261,7 @@ Responde individualmente a partir del caso que elegiste.
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P12` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha |  24/11/2026|
 | UD / RA / CE | `UD4 / RA03 / CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
 | Agrupamiento | Individual; una sola tabla de caso. |
 | Modalidad y origen de evidencia | Documental, a partir de los datos ficticios del caso A facilitados por el profesor. |
@@ -271,4 +271,4 @@ Responde individualmente a partir del caso que elegiste.
 | Interpretación | Patrón compatible con anemia microcítica e hipocrómica, con RDW-CV elevado. |
 | Incidencias y acciones | No se detectaron incidencias en los cálculos. Se comprobaron las unidades y la coherencia de los resultados. |
 | Ruta de residuos | No aplica a la resolución digital. Si se desecha papel, se gestiona como residuo urbano o asimilable a urbano. |
-| Estado de entrega | Borrador |
+| Estado de entrega |Pendiente de revisar.|
