@@ -248,7 +248,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 ### Imagen 8 — Leucocitos observados
 
-- **Archivo previsto:** `../assets/P05/<img width="1280" height="1600" alt="image" src="https://github.com/user-attachments/assets/33429821-c269-43ba-9c2b-a34bdbe9eb9f" />
+- **Archivo previsto:** `../assets/P05/ />
 `
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
