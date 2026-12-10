@@ -153,7 +153,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Identifica el colorante, el tampón, los recipientes y el microscopio; indica el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/P07_01_materiales.jpg)
+![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/70b7a5e5-4408-4387-86b7-cce7e600843d" />
 
 *Figura 1. Materiales y equipos previstos; indica cuáles se utilizaron realmente.*
 
@@ -164,7 +164,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/P07_02_extension_previa.jpg)
+![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/88baf105-3f6d-46b2-90cc-4126ab833eea" />
 
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
 
@@ -175,7 +175,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Indica el momento del procedimiento y el tiempo aplicado según las instrucciones del fabricante.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.](../assets/P07/P07_03_primera_fase.jpg)
+![Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.](../assets/P07/<img width="1073" height="1600" alt="image" src="https://github.com/user-attachments/assets/99906b2f-baac-4921-8d41-2f9a066361e7" />
 
 *Figura 3. Primera fase de la tinción; identifica el método y la modalidad de la imagen.*
 
@@ -186,7 +186,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Indica los volúmenes y el tiempo solo si coinciden con el inserto, la etiqueta o las instrucciones del fabricante.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.](../assets/P07/P07_04_mezcla_colorante_tampon.jpg)
+![Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.](../assets/P07/<img width="1035" height="1600" alt="image" src="https://github.com/user-attachments/assets/dfaa6237-a95b-4e7a-886e-7158c4d522be" />
 
 *Figura 4. Aplicación de la mezcla; identifica las condiciones seguidas y el origen de la imagen.*
 
@@ -197,7 +197,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe el aspecto general y la modalidad/origen; no formules diagnósticos.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Extensión sanguínea seca después de completar la tinción de Wright.](../assets/P07/P07_05_extension_tenida.jpg)
+![Extensión sanguínea seca después de completar la tinción de Wright.](../assets/P07/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/c5953714-9348-48ee-9ec4-a26e9e93084c" />
 
 *Figura 5. Aspecto general de la extensión teñida tras el secado.*
 
@@ -208,7 +208,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_06_eritrocito.jpg)
+![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/851cd0ff-a7c8-4e96-8360-f322d80880af" />
+
 
 *Figura 6. Eritrocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -219,7 +220,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_07_neutrofilo.jpg)
+![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/84dc9604-c570-4d7c-9487-11a4d2469c91" />
+
 
 *Figura 7. Neutrófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -230,7 +232,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe la morfología y coloración de los gránulos observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_08_eosinofilo.jpg)
+![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2290483b-b6b4-4afe-a659-e21ef87d95ae" />
 
 *Figura 8. Eosinófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -241,7 +243,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe la morfología y coloración de los gránulos observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_09_basofilo.jpg)
+![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b615e361-c633-411e-bef9-254b1acad190" />
 
 *Figura 9. Basófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -252,7 +254,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe la morfología y coloración observadas; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Monocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_10_monocito.jpg)
+![Monocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/fa5028ac-93df-469a-a522-a4af533cf507" />
+
 
 *Figura 10. Monocito observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -263,7 +266,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe la morfología y coloración observadas; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_11_linfocito.jpg)
+![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/533ad58b-068f-4839-b8d6-67c308ef66d8" />
 
 *Figura 11. Linfocito observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -274,7 +277,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Describe el aspecto y coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/P07_12_plaqueta.jpg)
+![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/7afb85e8-abee-4e7f-9932-35416492ae76" />
 
 *Figura 12. Plaqueta observada; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
