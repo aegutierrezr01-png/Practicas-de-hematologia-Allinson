@@ -101,7 +101,7 @@ El frotis sanguíneo debe proceder de la [preparación P03](P03_Preparacion_exte
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Allison Gutiérrez Rodríguez.
-- **Fecha real de realización:** 
+- **Fecha real de realización:** 20/10/2026
 - **Grupo:** Laboratorio Clínico y Biomédico.
 - **Pareja de trabajo, si procede:** Trabajo en grupo con tinción individual.
 - **Rol o tarea principal:** Preparé mi portaobjetos, realicé la tinción de mi extensión sanguínea y observé las células al microscopio.
@@ -320,7 +320,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha |  |
+| Fecha |  20/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
 | Agrupamiento | Trabajo en grupo con realización individual de la tinción. |
 | Modalidad y origen de evidencia | Práctica real de laboratorio y fotografías del procedimiento realizado. |
@@ -330,4 +330,4 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Interpretación | La tinción facilita la diferenciación de las células mediante la coloración de sus estructuras. |
 | Incidencias y acciones | Recorrido de diferentes zonas de la extensión para localizar los distintos tipos de células. |
 | Ruta de residuos | Los materiales contaminados con sangre corresponden a residuos biológicos, los portaobjetos rotos contaminados a punzocortantes y los restos de colorantes a residuos químicos según las indicaciones del centro. |
-| Estado de entrega | Borrador. |
+| Estado de entrega | Pendiente de revisar. |
