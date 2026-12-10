@@ -108,13 +108,13 @@ Consulta de las referencias enlazadas: **12/10/2026**. No se ha identificado un 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada — excedente EDTA / real autorizada — sangre capilar propia / demostración / simulada / documental; describe]
-- **Origen y código docente de la muestra:** [Laboratorio/banco de sangre o propia; código no identificativo, sin datos clínicos]
+- **Nombre y apellidos:** Allison Gutiérrez Rodríguez
+- **Fecha real de realización:** 15/10/2026
+- **Grupo:** 
+- **Pareja de trabajo, si procede:** Trabajo individual.
+- **Rol o tarea principal:** Preparé el material, rotulé el portaobjetos, realicé la extensión sanguínea y observé el resultado obtenido.
+- **Modalidad realmente realizada:** Realización individual de una extensión sanguínea mediante la técnica en cuña.
+- **Origen y código docente de la muestra:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -124,13 +124,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera microscopio u otros equipos realmente autorizados; si no usas ninguno, «No aplica»] |
-| Reactivos/materiales | [Portaobjetos, extensor, material de transferencia autorizado, muestra aprobada, guantes, antiséptico si procede y material de limpieza] |
+| Instrumental | Portaobjetos, portaobjetos extensor, gradilla, material de transferencia de la muestra y rotulador. |
+| Equipos | No aplica. |
+| Reactivos/materiales | Muestra de sangre, alcohol, guantes, bata y papel protector para la mesa de trabajo. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Envoltorios y papel sin contaminar. | Urbanos o asimilables a los urbanos |
+| Material de vidrio contaminado destinado a desecharse. | Punzocortantes |
+| Guantes, papel y material desechable contaminado con sangre. | Biológicos o infecciosos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -140,9 +142,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
+| Cálculos (si procede) | No aplica. |
+| Configuración de equipos (si procede) | No aplica. |
+| Características del producto o resultado final | En la extensión que aparece en la fotografía se observa una zona más gruesa cerca del inicio y otra más fina hacia el extremo. La sangre ocupa parte del portaobjetos y queda un pequeño resto de la gota inicial. No se aprecian agujeros ni estrías marcadas a simple vista. El borde final podría estar mejor definido. La valoración es macroscópica y corresponde a la extensión realizada durante la práctica individual. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -153,8 +155,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P03/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/060fdb46-816f-4d24-85ab-f6e7b8fdb55d" />
 
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Antes de comenzar preparé el puesto de trabajo y coloqué los portaobjetos, la muestra de sangre en la gradilla, el alcohol y el resto del material necesario. En la imagen se observa el material organizado para realizar la extensión.
+- **Imagen del alumnado:** Fotografía propia de la preparación inicial de la práctica individual, incluida arriba.
 
 *Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
 
@@ -163,8 +165,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto para el alumnado:** `../assets/P03/<img width="949" height="1600" alt="image" src="https://github.com/user-attachments/assets/35b8b64f-28ca-45e1-81e2-8bcf9f3843b3" />
 
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Rotulé el portaobjetos antes de añadir la sangre con el código P03, la fecha 15/10/2026 y la inicial de mi nombre. De esta manera podía identificar mi preparación y evitar confusiones.
+- **Imagen del alumnado:** Fotografía propia del portaobjetos rotulado durante la práctica individual, incluida arriba.
 
 *Figura 2. Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.*
 
@@ -173,8 +175,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto para el alumnado:** `../assets/P03/<img width="1600" height="1202" alt="image" src="https://github.com/user-attachments/assets/88908400-de1f-45d1-948a-c9aca6963e02" />
 
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Coloqué una pequeña gota de sangre cerca de uno de los extremos del portaobjetos, dejando espacio suficiente para deslizar el extensor. El tamaño y la posición de la gota son importantes para evitar que la extensión quede demasiado gruesa.
+- **Imagen del alumnado:** Fotografía aportada de la colocación de la gota durante la práctica individual, incluida arriba.
 
 *Figura 3. Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.*
 
@@ -183,8 +185,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto para el alumnado:** `../assets/P03/<img width="1320" height="1170" alt="image" src="https://github.com/user-attachments/assets/9adbd672-359c-42f0-887b-ca2aff83b984" />
 
 - **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** En este paso coloqué el portaobjetos extensor inclinado sobre la gota de sangre para distribuirla por su borde y realizar la extensión. En la imagen también se observa el uso de bata y guantes durante el procedimiento.
+- **Imagen del alumnado:** Fotografía propia del procedimiento realizado durante la práctica individual, incluida arriba.
 
 *Figura 4. Observa cómo se apoya el borde del extensor sobre la gota con un ángulo de 30–45°.*
 
@@ -193,8 +195,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto para el alumnado:** `../assets/P03/<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a9150e4-1d12-4597-bcdd-7d830fcaf5c5" />
 
 - **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Resultado final de la extensión sanguínea. Se observa una zona de mayor grosor y otra más fina hacia el extremo. También quedó un pequeño resto de sangre en la zona inicial. Aunque conseguí extender la muestra, podría mejorar la uniformidad y la forma del borde final.
+- **Imagen del alumnado:** Fotografía aportada del resultado final de la práctica individual, incluida arriba.
 
 *Figura 5. Describe la extensión real obtenida y documenta sus características y defectos.*
 
@@ -204,19 +206,23 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Quedó un pequeño resto de sangre en la zona inicial y el borde final no quedó del todo definido. | Posible exceso de sangre o falta de uniformidad en el movimiento del extensor. | Utilizar una gota más pequeña y mantener el mismo ángulo, presión y velocidad durante toda la extensión. | Sí, parcialmente, porque la extensión podría haber quedado más uniforme. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Compara tus extensiones y justifica cuál presenta mejor calidad técnica y qué defectos observas. Relaciona la valoración con el origen de la sangre, la técnica y las evidencias. No formules diagnóstico ni afirmes validez clínica.
+Al observar la extensión que realicé, pude distinguir una zona más gruesa y otra más fina. La sangre se distribuyó sobre el portaobjetos, aunque quedó un pequeño resto de la gota inicial y el borde final podría estar mejor definido.
 
-[Escribe aquí tu interpretación técnica.]
+El tamaño de la gota, la inclinación del extensor y la velocidad del movimiento influyen directamente en el grosor de la extensión. Si la gota es demasiado grande o el movimiento no es uniforme, pueden quedar zonas con mayor acumulación de sangre.
+
+La zona más fina es la que podría resultar más adecuada para una tinción y observación posterior. En esta práctica solo valoré el aspecto de la extensión a simple vista, por lo que no puedo comprobar la distribución de las células ni realizar una interpretación diagnóstica. La fotografía documenta una extensión y no permite compararla con otras preparaciones ni valorar el efecto del anticoagulante.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
+Con esta práctica conseguí realizar una extensión sanguínea mediante la técnica en cuña y aprendí la importancia de controlar el tamaño de la gota, la inclinación del extensor y la velocidad del movimiento.
 
-[Escribe aquí tu conclusión.]
+Aunque el resultado podría mejorar, conseguí distribuir la sangre sobre el portaobjetos y obtener una zona más fina. También comprendí la importancia de rotular correctamente el material y utilizar las medidas de protección al trabajar con muestras de sangre.
+
+La valoración del resultado se realizó a simple vista, sin tinción ni observación microscópica, por lo que no permite comprobar la morfología celular ni obtener conclusiones clínicas.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -224,33 +230,33 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 
 **1. Procedimiento:** ¿Qué decisiones sobre la técnica realizada (localización de la gota, volumen de la gota, inclinación del portaobjetos extensor, apoyo y fuerza del portaobjetos extensor, velocidad del movimiento extensor) influyeron más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
+   Lo que más influyó fue el tamaño de la gota y la forma de deslizar el extensor. Es importante colocar la gota cerca de un extremo, mantener una inclinación de entre 30 y 45 grados y realizar un movimiento continuo, sin ejercer demasiada presión. Al observar el resultado, pude ver que había una zona más gruesa y que quedó un pequeño resto de sangre al inicio, por lo que debo controlar mejor la cantidad de sangre y el movimiento.
 
 **2. Interpretación:** ¿Por qué es importante realizar una extensión correcta?
 
-   [Respuesta del alumnado]
+   Porque permite distribuir bien las células sanguíneas y facilita su observación e identificación al microscopio después de la tinción. Si la extensión es demasiado gruesa, las células pueden quedar superpuestas y dificultar su estudio.
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-   [Respuesta del alumnado]
+   La zona de monocapa, situada cerca del borde de pluma, es la más importante porque los hematíes están distribuidos de forma uniforme y apenas se superponen. Esto permite observar mejor la forma, el tamaño y las características de las células sanguíneas.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
-   [Respuesta del alumnado]
+   Mejoraría el control del tamaño de la gota y mantendría una velocidad y una inclinación constantes al deslizar el extensor. También intentaría conseguir una extensión más uniforme y con un borde de pluma mejor definido.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 15/10/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual. |
+| Modalidad y origen de evidencia | Realización individual de la extensión sanguínea con evidencias fotográficas aportadas de la práctica. |
+| Materiales, equipo o fuente usados | Portaobjetos, extensor, muestra de sangre, gradilla, material de transferencia, rotulador, alcohol, bata y guantes. |
+| Controles | Rotulación del portaobjetos, posición y tamaño de la gota, colocación del extensor y valoración visual de la extensión final. |
+| Resultado | Extensión sanguínea con una zona más gruesa y otra más fina, con un pequeño resto de sangre en el inicio. |
+| Interpretación | La extensión permite valorar la distribución macroscópica de la sangre, aunque se puede mejorar su uniformidad y el borde de pluma. |
+| Incidencias y acciones | Pequeño resto de sangre en la zona inicial. Como mejora, utilizar una gota más pequeña y mantener un movimiento uniforme. |
+| Ruta de residuos | Separación de residuos urbanos, punzocortantes y biológicos según las instrucciones del centro. |
+| Estado de entrega | Borrador |
