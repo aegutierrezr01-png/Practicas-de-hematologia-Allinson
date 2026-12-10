@@ -288,7 +288,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** [Documenta la gestión de residuos sin mostrar datos personales ni prácticas inseguras; indica el origen/modalidad.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/P07_13_gestion_residuos.jpg)
+![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/<img width="1274" height="734" alt="image" src="https://github.com/user-attachments/assets/75b0c14a-b8dc-40c9-9b46-fa86621afdfc" />
 
 *Figura 13. Gestión de residuos de colorantes; identifica la modalidad y evita mostrar etiquetas con datos personales.*
 
