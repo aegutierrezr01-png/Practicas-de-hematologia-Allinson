@@ -175,7 +175,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Corte con bisturí o cuchilla y regla de seis porciones de patata sin piel, con dimensiones aproximadas de 3 × 3 × 0,8 cm.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/[P01_02_corte_porciones.jpg](https://github.com/aegutierrezr01-png/Practicas-de-hematologia-Allinson/blob/main/docs/assets/P01/P01-2%20H.jpeg?raw=true))
+![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/<img width="1600" height="549" alt="image" src="https://github.com/user-attachments/assets/0628d8ea-0cdf-4975-8916-e1232fec5eb8" />
+
 
 *Figura 2. Porciones prismáticas cortadas y listas para agruparse por condición.*
 
