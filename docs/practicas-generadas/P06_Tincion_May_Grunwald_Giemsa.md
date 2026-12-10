@@ -97,8 +97,8 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Allison
-- **Fecha real de realización:** 
-- **Grupo:** 
+- **Fecha real de realización:** 10/11/2026
+- **Grupo:** Grupo 1
 - **Pareja de trabajo, si procede:** Trabajo en grupo con tinción individual.
 - **Rol o tarea principal:** Participé en la preparación del material y realicé individualmente mi extensión sanguínea, la tinción y la observación al microscopio.
 - **Modalidad realmente realizada:** Práctica real en el laboratorio del centro bajo supervisión docente.
@@ -347,4 +347,4 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 | Interpretación | Diferenciación de los elementos formes mediante su morfología y afinidad por los colorantes ácidos y básicos. |
 | Incidencias y acciones | No conseguí localizar todos los tipos de leucocitos. Como mejora, observaría más campos microscópicos. |
 | Ruta de residuos | Colorantes al recipiente de residuos químicos, material contaminado con sangre al contenedor de residuos biológicos y lancetas al contenedor de punzocortantes. |
-| Estado de entrega | Borrador. |
+| Estado de entrega | Pendiente de revisar..|
