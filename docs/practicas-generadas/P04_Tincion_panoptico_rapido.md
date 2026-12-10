@@ -151,7 +151,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el kit, los recipientes, el microscopio y el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a81dd74c-a6b5-430d-9d40-9d0ece35e67d" />
+![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/89da43cd-93d7-4843-b09f-494444d58887" />
 
 *Figura 1. Materiales y equipos previstos para la práctica; indica qué se utilizó realmente.*
 
