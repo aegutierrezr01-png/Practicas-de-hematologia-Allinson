@@ -100,13 +100,13 @@ El frotis sanguíneo debe proceder de la [preparación P03](P03_Preparacion_exte
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Allison Gutiérrez Rodríguez.
+- **Fecha real de realización:** 
+- **Grupo:** Laboratorio Clínico y Biomédico.
+- **Pareja de trabajo, si procede:** Trabajo en grupo con tinción individual.
+- **Rol o tarea principal:** Preparé mi portaobjetos, realicé la tinción de mi extensión sanguínea y observé las células al microscopio.
+- **Modalidad realmente realizada:** Práctica real de laboratorio. Trabajamos en grupo, pero cada uno realizó su propia tinción.
+- **Código o descripción del material/dataset:** Extensión sanguínea procedente de P03, identificada como P03 A.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -116,15 +116,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos con frotis P03, puente/gradilla de tinción, tres recipientes compatibles de boca ancha, papel absorbente, frasco lavador, pipeta Pasteur solo si el protocolo la requiere] |
-| Equipos | [Microscopio óptico; objetivo utilizado y aceite de inmersión si procede] |
-| Reactivos/materiales | [Kit panóptico rápido nº 1, nº 2 y nº 3; tampón/líquido de aclarado autorizado; EPI según FDS/PNT] |
+| Instrumental | Portaobjetos con la extensión sanguínea de P03, gradilla, tres recipientes de boca ancha, papel absorbente y frasco lavador. |
+| Equipos | Microscopio óptico. |
+| Reactivos/materiales | Las tres soluciones del panóptico rápido: fijador nº 1, eosina nº 2 y colorante azul nº 3, líquido de aclarado, bata y guantes. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Material desechable con sangre] | [Biológicos o infecciosos] |
-| [Portaobjetos roto contaminado, si lo hubiera] | [Punzocortantes] |
-| [Residuos no contaminados que el centro permita] | [Urbanos o asimilables a los urbanos] |
+| Guantes y material desechable contaminado con sangre. | Biológicos o infecciosos. |
+| Portaobjetos rotos contaminados, si los hubiera. | Punzocortantes. |
+| Papel y otros materiales que no estén contaminados. | Urbanos o asimilables a los urbanos. |
 
 Las soluciones de tinción y el papel con restos de reactivo pueden ser residuos químicos peligrosos: no se incluyen en los tres tipos de la tabla y se gestionan por la ruta específica que determinen las FDS y el centro. Escribe «No aplica» en las filas que no correspondan.
 
@@ -136,9 +136,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No aplica, salvo cálculo expresamente solicitado por el docente] |
-| Configuración de equipos (si procede) | [Identifica microscopio y objetivo empleados; anota solo la configuración realmente usada y el uso de aceite si procede] |
-| Características del producto o resultado final | [Describe zona de lectura, contraste, fondo, precipitados, artefactos y conservación celular; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
+| Cálculos (si procede) | No aplica. No fue necesario realizar cálculos para esta práctica. |
+| Configuración de equipos (si procede) | Utilicé el microscopio óptico para observar la extensión sanguínea después de la tinción. |
+| Características del producto o resultado final | Después de realizar la tinción, mi extensión sanguínea de P03 A presentó una coloración violácea. Al observarla al microscopio pude localizar los distintos elementos formes de la sangre y diferenciar los leucocitos. El contraste de la tinción me ayudó a distinguir las células. La valoración fue visual y se realizó sobre la preparación que teñí durante la práctica. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -148,8 +148,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos preparados para la tinción panóptico rápido.
-- **Pie de foto:** [Identifica el kit, los recipientes, el microscopio y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Fotografía propia de los materiales que preparamos para la tinción. Se observan los tres recipientes con el fijador, la eosina y el colorante azul, los portaobjetos, la gradilla y el frasco lavador. Para la observación posterior utilicé el microscopio óptico.
+- **Imagen del alumnado:** Fotografía propia tomada durante la práctica.
 
 ![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/89da43cd-93d7-4843-b09f-494444d58887" />
 
@@ -159,8 +159,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Mi extensión sanguínea identificada como P03 A antes de comenzar la tinción. Se observa el frotis seco con su coloración natural.
+- **Imagen del alumnado:** Fotografía propia de la extensión sanguínea.
 
 ![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../assets/P04/<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/d3f39e13-b449-46a6-8354-2ec8fadba006" />
 
@@ -170,8 +170,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_03_inmersion_colorante.jpg`
 - **Texto alternativo:** Portaobjetos con el frotis sumergido en una de las soluciones panópticas.
-- **Pie de foto:** [Indica en cuál de las tres soluciones se realiza la inmersión y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Inmersión del portaobjetos en la solución nº 2, correspondiente a la eosina. Esta solución permite teñir de rosado determinados componentes celulares.
+- **Imagen del alumnado:** Fotografía propia tomada durante la tinción.
 
 ![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a12e589b-b68f-4ed5-ba19-47ca7a90ee85" />
 
@@ -182,8 +182,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción panóptico rápido y el secado.
-- **Pie de foto:** [Describe el aspecto general y la modalidad/origen de la imagen, sin atribuir hallazgos no observados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Resultado final de mi extensión sanguínea después de realizar la tinción. Se aprecia una coloración violácea en la zona donde se encuentra la extensión.
+- **Imagen del alumnado:** Fotografía propia del resultado de mi tinción.
 
 ![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/<img width="1600" height="1333" alt="image" src="https://github.com/user-attachments/assets/7dec6428-221f-43a9-9193-7a332cb3c9b7" />
 
@@ -193,8 +193,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_05_eritrocito.jpg`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** El eritrocito se reconoce por su forma redondeada, su color rosado, la ausencia de núcleo y la zona central más clara.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/988c2d6e-150c-4434-9527-6e95f3371238" />
 
@@ -204,8 +204,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** El neutrófilo se diferencia por su núcleo dividido en varios lóbulos y su citoplasma con gránulos finos.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e8077e1d-cd6e-49f5-94bb-4b4afdd48173" />
 
@@ -216,8 +216,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_07_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** El basófilo se caracteriza por tener gránulos de color azul oscuro o violeta que pueden dificultar la visualización del núcleo.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8213962c-47f8-4df7-9f02-73b9d5acb828" />
 
@@ -227,8 +227,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** El eosinófilo se reconoce por su núcleo normalmente bilobulado y sus gránulos de color rojizo o anaranjado.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1297" height="1600" alt="image" src="https://github.com/user-attachments/assets/261c7a56-5347-4040-bece-193b97588081" />
 
@@ -239,8 +239,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** El monocito se caracteriza por su tamaño, su núcleo con forma arriñonada o irregular y su citoplasma abundante de color gris azulado.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f477700a-66dd-4ab0-ba3f-153d8eb50c1d" />
 )
@@ -251,8 +251,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** El linfocito se reconoce por su núcleo redondeado, que ocupa gran parte de la célula, y por la pequeña cantidad de citoplasma que suele presentar.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/60f87e63-7d05-4f83-b80b-4db6709cee9b" />
 
@@ -262,8 +262,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Las plaquetas son fragmentos celulares sin núcleo, de tamaño mucho menor que los eritrocitos y con pequeños gránulos de color violáceo.
+- **Imagen del alumnado:** Imagen adjunta.
 
 ![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/3c85ff9d-23c7-4009-ba5b-45004d7fe432" />
 
@@ -273,19 +273,27 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Localización de los distintos tipos de leucocitos. | Algunos leucocitos se encuentran en menor proporción que otros. | Recorrer diferentes zonas de la extensión y ajustar el enfoque del microscopio. | No impidió que pudiera observar los diferentes tipos de células. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la secuencia funcional de fijación/tinción y evaluar una preparación por contraste, precipitados, artefactos y zona de lectura. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+Al realizar la tinción pude comprobar que los colorantes ayudan a diferenciar las células sanguíneas. El fijador permite conservar las estructuras celulares, mientras que la eosina y el colorante azul permiten distinguir el núcleo, el citoplasma y los gránulos.
+
+Mi extensión presentó una coloración violácea después de la tinción. Durante la observación al microscopio pude diferenciar los elementos formes de la sangre y reconocer los distintos tipos de leucocitos.
+
+Para valorar la calidad de la preparación es importante buscar una zona donde las células estén bien distribuidas y no se encuentren demasiado juntas. También hay que tener en cuenta el contraste, los posibles precipitados y los artefactos que puedan dificultar la observación.
+
+La valoración que realicé fue cualitativa y tuvo como finalidad aprender a reconocer las células sanguíneas, no establecer un diagnóstico.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento aplicado a tu frotis de P03 permitió alcanzar el objetivo de obtener una tinción valorable? Justifica tu valoración a partir del resultado observado y señala la limitación que más condicionó la conclusión.
 
-[Escribe aquí tu conclusión.]
+Considero que conseguí el objetivo de la práctica, ya que realicé la tinción de mi propia extensión sanguínea y pude observar los diferentes tipos de células al microscopio. Aunque trabajamos en grupo, cada uno realizó su tinción de forma individual.
+
+Esta práctica me ayudó a comprender la función de cada colorante y a diferenciar las células según su forma, tamaño, núcleo y citoplasma. La principal limitación es que la valoración fue visual y no se realizó un análisis cuantitativo de las células.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -293,33 +301,33 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** Considerando que la técnica exige sumergir el portaobjetos 5 veces durante 1 segundo en cada uno de los tres reactivos, ¿qué consecuencias visuales tendría prolongar o reducir significativamente estos tiempos de inmersión?
 
-   [Respuesta del alumnado]
+   Si dejamos el portaobjetos demasiado tiempo en los colorantes, las células pueden quedar muy teñidas y resultar más difícil distinguir sus estructuras. Si reducimos demasiado el tiempo, la tinción puede quedar muy clara y con poco contraste. Por eso es importante respetar los tiempos de cada solución.
 
 **2. Interpretación:** Teniendo en cuenta que la eosina (Panóptico n.º 2) tiñe de rosáceo las estructuras básicas y el Panóptico n.º 3 tiñe de azulado las estructuras ácidas, ¿qué orgánulos o tipos celulares concretos presentes en la sangre se deberían ver con cada color?
 
-   [Respuesta del alumnado]
+   Con la eosina se tiñen de rosado los eritrocitos por su contenido en hemoglobina y de rojizo o anaranjado los gránulos de los eosinófilos. Con el colorante azul se tiñen los núcleos de los leucocitos por su contenido en ácidos nucleicos y los gránulos de los basófilos, que presentan una coloración azulada o violácea.
 
 **3. Conclusiones:** Imagina que concluyes que el resultado anómalo se debió a que la sangre era antigua. ¿Qué pruebas o evidencias visuales de tu observación microscópica te permitieron descartar que el error estuviera en una mala ejecución de la extensión sanguínea inicial?
 
-   [Respuesta del alumnado]
+   Para descartar un error en la extensión inicial comprobaría que las células estuvieran bien distribuidas, que hubiera una zona de lectura adecuada y que no existieran acumulaciones excesivas de células. Si la distribución fuera correcta, pero aparecieran alteraciones en la forma de las células, podría sospechar que se deben al estado de conservación de la sangre. Aun así, tendría que comprobar la fecha de extracción y las condiciones de conservación para confirmar esa causa.
 
 **4. Aprendizaje y transferencia:** ¿Qué paso específico del proceso manual (la realización del frotis inicial, tinción, observación) crees que debes seguir perfeccionando para asegurar el éxito en futuras extensiones sanguíneas?
 
-   [Respuesta del alumnado]
+   Creo que debo seguir practicando la observación al microscopio, especialmente la búsqueda y diferenciación de los leucocitos que aparecen en menor cantidad. También es importante controlar bien los tiempos de tinción para conseguir un buen contraste y facilitar la identificación de las células.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha |  |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Trabajo en grupo con realización individual de la tinción. |
+| Modalidad y origen de evidencia | Práctica real de laboratorio y fotografías del procedimiento realizado. |
+| Materiales, equipo o fuente usados | Frotis P03 A, fijador, eosina, colorante azul, recipientes de tinción, gradilla, frasco lavador, papel absorbente, guantes y microscopio óptico. |
+| Controles | Identificación del portaobjetos, aspecto de la extensión antes y después de la tinción y valoración visual del contraste celular. |
+| Resultado | Extensión sanguínea teñida de color violáceo que permitió observar y diferenciar las células sanguíneas. |
+| Interpretación | La tinción facilita la diferenciación de las células mediante la coloración de sus estructuras. |
+| Incidencias y acciones | Recorrido de diferentes zonas de la extensión para localizar los distintos tipos de células. |
+| Ruta de residuos | Los materiales contaminados con sangre corresponden a residuos biológicos, los portaobjetos rotos contaminados a punzocortantes y los restos de colorantes a residuos químicos según las indicaciones del centro. |
+| Estado de entrega | Borrador. |
