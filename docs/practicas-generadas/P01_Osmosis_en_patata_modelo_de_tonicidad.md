@@ -222,7 +222,7 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-|  «No se detectaron incidencias»| [Completa] | [Completa] | [No|
+|  «No se detectaron incidencias»| No se ha detectado incidencias | Ninguna| No|
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
