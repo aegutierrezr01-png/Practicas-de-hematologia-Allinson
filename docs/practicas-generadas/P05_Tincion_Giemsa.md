@@ -254,7 +254,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Pie de foto:** [Incluye los tipos leucocitarios que puedan identificarse con seguridad; indica la procedencia de cada campo e incluye aumento/escala solo si se conocen. Escribe «No aplica» para los no disponibles.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» si no está disponible.]
 
-![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/![Uploading image.png…]()
+)
 
 *Figura 8. Leucocitos observados; registra los tipos identificables y el origen de cada imagen.*
 
