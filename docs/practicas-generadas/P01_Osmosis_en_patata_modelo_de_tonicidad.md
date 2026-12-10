@@ -158,12 +158,13 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 1 — Preparación de los medios
 
-- **Archivo previsto:** `../assets/P01/![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/P01_01_preparacion_medios.jpg)`
+- **Archivo previsto:** `../assets/P01/P01_01_preparacion_medios.jpg`
 - **Texto alternativo:** Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.
 - **Pie de foto:** Preparación de 100 mL de disolución de NaCl al 5 % (m/v) y rotulado de ambos medios: agua destilada (hipotónico) y NaCl (hipertónico).
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/P01_01_preparacion_medios.jpg)
+![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/<img width="1600" height="1143" alt="image" src="https://github.com/user-attachments/assets/12080a01-1f6b-4622-a07c-3c2b7d805d53" />
+)
 
 *Figura 1. Medios preparados y rotulados antes de iniciar la comparación.*
 
