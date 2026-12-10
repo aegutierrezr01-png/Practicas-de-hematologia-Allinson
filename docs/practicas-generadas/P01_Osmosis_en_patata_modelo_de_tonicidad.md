@@ -105,7 +105,7 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 - **Nombre y apellidos:** Allinson Elisama Gutiérrez Rodríguez
 - **Fecha real de realización:** 01/10/2026
-- **Grupo:** 3
+- **Grupo:** Grupo 2
 - **Pareja de trabajo, si procede:** Natalia, Allinson y Cristina.
 - **Rol o tarea principal:** Participación en la preparación de las muestras de patata, realización de la práctica y registro de los resultados.
 - **Modalidad realmente realizada:** Práctica real en grupo.
