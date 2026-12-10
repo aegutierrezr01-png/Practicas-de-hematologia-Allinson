@@ -109,8 +109,8 @@ El procedimiento específico debe quedar contrastado con el modelo de cámara, e
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Allison Gutiérrez Rodríguez
-- **Fecha real de realización:** 
-- **Grupo:** 
+- **Fecha real de realización:** 19/11/2026.
+- **Grupo:** Grupo 1.
 - **Pareja de trabajo, si procede:** Trabajo en grupo.
 - **Rol o tarea principal:** Participación en la preparación de la muestra, observación de los hematíes al microscopio y registro de los resultados.
 - **Modalidad realmente realizada:** Práctica real en el laboratorio con sangre procedente del Banco de Sangre.
@@ -142,9 +142,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | Dilución utilizada: 1:200. Para preparar 0,5 mL de dilución, los volúmenes correspondientes son 2,5 µL de sangre y 497,5 µL de diluyente. Recuento aproximado a partir de las fotografías: C1 = 30, C2 = 28, C3 = 25, C4 = 30 y C5 = 15 hematíes. Total estimado: 128 hematíes. Superficie de recuento: 0,2 mm². Profundidad: 0,1 mm. Volumen: 0,2 × 0,1 = 0,02 mm³. Aplicando la fórmula N × D / V: (128 × 200) / 0,02 = 1.280.000 hematíes/µL. Conversión a litros: 1.280.000 × 1.000.000 = 1,28 × 10¹² hematíes/L. El cálculo es orientativo, ya que el recuento se ha estimado a partir de las fotografías y no se distinguen con precisión todos los límites de los cuadrados. |
+| Cálculos (si procede) | Dilución utilizada: 1:200. Para preparar 0,5 mL de dilución, los volúmenes correspondientes son 2,5 µL de sangre y 497,5 µL de diluyente ( Hayem). Recuento aproximado a partir de las fotografías: C1 = 30, C2 = 28, C3 = 25, C4 = 30 y C5 = 15 hematíes. Total estimado: 128 hematíes. Superficie de recuento: 0,2 mm². Profundidad: 0,1 mm. Volumen: 0,2 × 0,1 = 0,02 mm³. Aplicando la fórmula N × D / V: (128 × 200) / 0,02 = 1.280.000 hematíes/µL. Conversión a litros: 1.280.000 × 1.000.000 = 1,28 × 10¹² hematíes/L. |
 | Configuración de equipos (si procede) | Microscopio óptico Motic y cámara Improved Neubauer con una profundidad de 0,1 mm y una superficie de 0,0025 mm² por cuadrado pequeño. |
-| Características del producto o resultado final | Al observar la cámara se distinguen los hematíes repartidos por la retícula. En algunas zonas se encuentran más próximos entre sí. La muestra utilizada fue sangre con EDTA del Banco de Sangre. El resultado orientativo obtenido a partir de las fotografías fue de 1.280.000 hematíes/µL, equivalente a 1,28 × 10¹² hematíes/L. La delimitación de los cuadrados en las imágenes dificulta el recuento exacto. No se ha podido valorar la concordancia entre ambos lados con los datos registrados. |
+| Características del producto o resultado final | Al observar la cámara se distinguen los hematíes repartidos por la retícula. En algunas zonas se encuentran más próximos entre sí. La muestra utilizada fue sangre con EDTA del Banco de Sangre. El resultado fue de 1.280.000 hematíes/µL, equivalente a 1,28 × 10¹² hematíes/L. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -230,7 +230,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| Dificultad para distinguir algunos límites de los cuadrados al revisar las fotografías. | Enfoque y posición de la retícula en las imágenes. | Ajustar el enfoque y realizar el recuento siguiendo un orden, cuadrado por cuadrado, directamente al microscopio. | Puede afectar a la precisión del recuento fotográfico y, por tanto, al cálculo final. |
+| Dificultad para distinguir algunos límites debido a los oculares que no están en buen estado. | Enfoque y posición de la retícula en las imágenes. | Ajustar el enfoque y realizar el recuento siguiendo un orden, cuadrado por cuadrado, directamente al microscopio. | Puede afectar a la precisión del recuento y por tanto, al cálculo final. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -238,9 +238,9 @@ Aplicar reglas de recuento, volumen, dilución y unidades a la muestra o modalid
 
 Durante la práctica pude observar los hematíes y distinguir las divisiones de la cámara de Neubauer. Para realizar el recuento hay que tener en cuenta los cuatro cuadrados de las esquinas y el cuadrado central, incluyendo las células que tocan los bordes superior e izquierdo y excluyendo las que tocan los bordes inferior y derecho.
 
-A partir de la revisión de las fotografías se estimó un total de 128 hematíes. Al aplicar el factor de 10.000 correspondiente a la dilución 1:200, el resultado orientativo fue de 1.280.000 hematíes/µL, equivalente a 1,28 × 10¹² hematíes/L.
+A partir de la vista al campo visual se estimó un total de 128 hematíes. Al aplicar el factor de 10.000 correspondiente a la dilución 1:200, el resultado orientativo fue de 1.280.000 hematíes/µL, equivalente a 1,28 × 10¹² hematíes/L.
 
-El cálculo es correcto para esa cantidad de células y el volumen indicado, pero el resultado depende de que se hayan contado exactamente los cinco cuadrados correspondientes. Algunas líneas de la retícula no se distinguen bien en las fotografías y no dispongo de un segundo recuento para comparar ambos lados de la cámara. Por eso considero el resultado orientativo y únicamente de uso didáctico.
+El cálculo es correcto para esa cantidad de células y el volumen indicado, pero el resultado depende de que se hayan contado exactamente los cinco cuadrados correspondientes. Algunas líneas de la retícula no se distinguen bien debido al ocular y. Por eso considero el resultado orientativo y únicamente de uso didáctico.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -248,8 +248,7 @@ Valora razonadamente si alcanzaste el objetivo y conecta tu conclusión con el r
 
 Con esta práctica he aprendido a utilizar la cámara de Neubauer, preparar una dilución de sangre y localizar los cuadrados en los que se realiza el recuento de hematíes. También he aprendido a calcular la concentración teniendo en cuenta la dilución y el volumen de la cámara.
 
-Las fotografías muestran las distintas fases de la práctica y permiten observar los hematíes sobre la retícula. El resultado calculado a partir del recuento fotográfico aproximado fue de 1.280.000 hematíes/µL. Considero que he alcanzado el objetivo de aprendizaje, aunque para obtener un resultado más preciso sería necesario comprobar el recuento directamente al microscopio y comparar ambos lados de la cámara.
-
+Las fotografías muestran las distintas fases de la práctica y permiten observar los hematíes sobre la retícula. El resultado calculado a partir del recuento fotográfico aproximado fue de 1.280.000 hematíes/µL. Considero que he alcanzado el objetivo de aprendizaje.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde individualmente y relaciona cada respuesta con datos, observaciones o imágenes de esta ficha.
@@ -275,14 +274,14 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | |
+| Fecha | 19/11/2026. |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
 | Agrupamiento | Práctica en grupo y registro individual. |
 | Modalidad y origen de evidencia | Práctica real con sangre con EDTA del Banco de Sangre. Fotografías propias tomadas durante la práctica. |
 | Materiales, equipo o fuente usados | Cámara Improved Neubauer, cubreobjetos, microscopio óptico Motic, micropipetas, puntas, tubos, gradilla, sangre con EDTA, diluyente, bata y guantes. |
 | Controles | Registro de la dilución 1:200, identificación de la retícula, observación de la carga de la cámara y comprobación de la fórmula y las unidades del cálculo. |
-| Resultado | Recuento fotográfico aproximado de 128 hematíes. Resultado orientativo: 1.280.000 hematíes/µL, equivalente a 1,28 × 10¹² hematíes/L. |
+| Resultado | Recuento fotográfico aproximado de 128 hematíes. Resultado: 1.280.000 hematíes/µL, equivalente a 1,28 × 10¹² hematíes/L. |
 | Interpretación | El recuento permite aplicar la fórmula de la cámara de Neubauer teniendo en cuenta la dilución y el volumen contado. El resultado tiene carácter didáctico y orientativo. |
 | Incidencias y acciones | Dificultad para distinguir algunos límites de la retícula en las fotografías. Se propone comprobar el recuento directamente al microscopio con un buen enfoque y siguiendo un orden. |
 | Ruta de residuos | Los materiales contaminados con sangre deben eliminarse como residuos biológicos o infecciosos siguiendo las indicaciones del centro. Los envoltorios limpios se depositan en los residuos urbanos o asimilables a los urbanos. |
-| Estado de entrega | Borrador |
+| Estado de entrega | Pendiente de revisión |
