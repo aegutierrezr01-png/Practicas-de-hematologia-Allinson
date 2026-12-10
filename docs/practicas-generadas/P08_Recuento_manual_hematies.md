@@ -155,7 +155,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Describe los materiales y la muestra codificada; indica procedencia y modalidad, sin fotografiar etiquetas identificativas.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/P08_01_preparacion.jpg)
+![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/71c528bf-ddb5-440f-875b-b9e67f4a6a89" />
+
 
 ### Imagen 2 — Preparación de la dilución
 
@@ -164,7 +165,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/P08_02_dilucion.jpg)
+![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/<img width="1141" height="1600" alt="image" src="https://github.com/user-attachments/assets/ecec974c-d2d0-4a02-bc4a-268109e94f52" />
+
 
 ### Imagen 3 — Carga de la cámara
 
@@ -173,7 +175,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Documenta la carga y señala si se observan burbujas, rebose o llenado irregular; indica la modalidad y el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/P08_03_carga_camara.jpg)
+![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/<img width="1117" height="1600" alt="image" src="https://github.com/user-attachments/assets/046b498d-c7c7-49cd-a7b7-5af3941556a8" />
 
 ### Imagen 4 — Cuadrante 1
 
@@ -182,7 +184,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/P08_04_cuadrante_1.jpg)
+![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b9236046-2dae-45f1-86df-d59a2b938d72" />
+
 
 ### Imagen 5 — Cuadrante 2
 
@@ -191,7 +194,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05_cuadrante_2.jpg)
+![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e0ae84b3-7511-4cfa-874e-39490b9e6fb7" />
 
 ### Imagen 6 — Cuadrante 3
 
@@ -200,7 +203,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/P08_06_cuadrante_3.jpg)
+![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e8bfc386-2b20-4bce-98f1-fc7085b0a841" />
 
 ### Imagen 7 — Cuadrante 4
 
@@ -209,7 +212,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/P08_07_cuadrante_4.jpg)
+![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4d7c56a7-a1ff-4844-bf6d-7784a8e0e3f9" />
+
 
 ### Imagen 8 — Cuadrante 5
 
@@ -218,7 +222,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/P08_08_cuadrante_5.jpg)
+![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/78dab377-e271-4201-9699-b3aaaad104cf" />
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
