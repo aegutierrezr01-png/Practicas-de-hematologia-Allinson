@@ -96,13 +96,13 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Allison
+- **Fecha real de realización:** 
+- **Grupo:** 
+- **Pareja de trabajo, si procede:** Trabajo en grupo con tinción individual.
+- **Rol o tarea principal:** Participé en la preparación del material y realicé individualmente mi extensión sanguínea, la tinción y la observación al microscopio.
+- **Modalidad realmente realizada:** Práctica real en el laboratorio del centro bajo supervisión docente.
+- **Código o descripción del material/dataset:** Extensión de sangre capilar propia teñida mediante May-Grünwald-Giemsa.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -112,13 +112,16 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Portaobjetos, portaobjetos biselado, lanceta, capilar, cristalizador, puente de tinción, pipetas, pera de aspiración y frasco lavador. |
+| Equipos | Microscopio óptico. |
+| Reactivos/materiales | Sangre capilar propia, colorante May-Grünwald, solución de Giemsa, agua destilada, aceite de inmersión, papel absorbente, guantes y bata. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel y envoltorios sin contaminar | Urbanos o asimilables a los urbanos. |
+| Lancetas y capilares utilizados | Punzocortantes. |
+| Guantes y material desechable contaminado con sangre | Biológicos o infecciosos. |
+| Restos de May-Grünwald y Giemsa | Residuos químicos. Se depositan por separado en el recipiente destinado a colorantes, según las normas del centro. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -128,9 +131,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) | |
+| Configuración de equipos (si procede) | Microscopio óptico para observar la extensión sanguínea teñida y diferenciar los elementos formes de la sangre. |
+| Características del producto o resultado final | Obtuve una extensión sanguínea teñida con una coloración general violácea. Durante la observación microscópica pude identificar eritrocitos, neutrófilos, basófilos, monocitos, linfocitos y plaquetas. La tinción me permitió diferenciar los elementos formes de la sangre. Los resultados proceden de mi propia preparación y tienen una finalidad educativa, no diagnóstica. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -140,8 +143,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Materiales preparados antes de comenzar la tinción de May-Grünwald-Giemsa. Se observan los portaobjetos, el cristalizador, el puente de tinción, las pipetas y los colorantes que utilizamos durante la práctica.
+- **Imagen del alumnado:** Fotografía de la práctica real realizada en grupo.
 
 ![Documenta los materiales y la preparación inicial de la actividad asignada.](../assets/P06/P06_01_preparacion.jpg)
 
@@ -151,8 +154,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_02_extension_sanguinea.jpg`
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
-- **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Se observan las extensiones sanguíneas antes de aplicar los colorantes. Realicé mi extensión con sangre capilar propia utilizando un portaobjetos biselado. En las extensiones se aprecian zonas de diferente grosor, aunque la cabeza, el cuerpo y la cola no se distinguen con la misma claridad en todas.
+- **Imagen del alumnado:** Fotografía de las extensiones realizadas durante la práctica real.
 
 ![Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.](../assets/P06/P06_02_extension_sanguinea.jpg)
 
@@ -162,8 +165,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_03_adicion_may_grunwald.jpg`
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
-- **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Aplicación del colorante May-Grünwald sobre las extensiones sanguíneas colocadas en el puente de tinción. Este paso se realiza antes de añadir Giemsa y permite fijar la muestra e iniciar la tinción. Cada integrante del grupo realizó su propia tinción.
+- **Imagen del alumnado:** Fotografía tomada durante el procedimiento de la práctica real.
 
 ![Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.](../assets/P06/P06_03_adicion_may_grunwald.jpg)
 
@@ -173,8 +176,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea teñida y seca, preparada para su observación microscópica.
-- **Pie de foto:** [Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Extensiones sanguíneas después de finalizar la tinción y el lavado. Presentan una coloración rosada y violácea. Una vez secas, las preparaciones están listas para su observación al microscopio, donde se puede valorar mejor el contraste entre las células.
+- **Imagen del alumnado:** Fotografía del resultado de las tinciones realizadas durante la práctica.
 
 ![Extensión sanguínea teñida y seca, preparada para su observación microscópica.](../assets/P06/P06_04_extension_tenida.jpg)
 
@@ -184,8 +187,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_05_eritrocitos.jpg`
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Durante la observación de mi extensión pude identificar eritrocitos. Se reconocen por su forma redondeada, ausencia de núcleo y coloración rosada, generalmente con una zona central más clara.
+- **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
 ![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/82447572-fd09-4355-a391-215afb0e19ba" />
 
@@ -195,8 +198,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Durante la observación microscópica identifiqué un neutrófilo. Sus características principales son el núcleo segmentado de color violeta y el citoplasma claro con gránulos finos, que permiten diferenciarlo de otros leucocitos.
+- **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
 ![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/66e918b6-6080-47e6-bb4b-322e675b99e4" />
 
@@ -218,8 +221,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_08_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Durante la observación microscópica identifiqué un basófilo. Se caracteriza por presentar gránulos gruesos de color azul oscuro o violeta, que pueden dificultar la visualización del núcleo.
+- **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
 ![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/2fbc39c0-70f5-4c0a-924d-9a4f11a65c22" />
 
@@ -230,8 +233,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Durante la observación microscópica identifiqué un monocito. Es un leucocito de mayor tamaño que presenta normalmente un núcleo arriñonado de color violeta y un citoplasma abundante de tono azul grisáceo.
+- **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
 ![Monocito observado en la extensión sanguínea teñida.](../assets/P06/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/1d93775a-2c71-44ec-ac72-fe7a88c9fab7" />
 
@@ -242,8 +245,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Durante la observación microscópica identifiqué un linfocito. Se reconoce por su núcleo redondeado de color violeta oscuro, que ocupa gran parte de la célula, y por la pequeña cantidad de citoplasma azulado que lo rodea.
+- **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
 ![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8eff1853-5d65-4fb9-9ccb-2071135bf291" />
 
@@ -254,8 +257,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
-- **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Durante la observación microscópica también pude identificar plaquetas. Son fragmentos celulares de pequeño tamaño, sin núcleo y con granulaciones violáceas, mucho más pequeños que los eritrocitos.
+- **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
 ![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f57386f7-80a4-4f08-b602-da6dd5bd7442" />
 
@@ -266,8 +269,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P06/P06_12_gestion_residuos_colorantes.jpg`
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Al finalizar la tinción, depositamos los restos de colorantes en el recipiente destinado a los residuos químicos, utilizando guantes. De esta manera evitamos verter los colorantes directamente al desagüe.
+- **Imagen del alumnado:** Fotografía tomada durante la gestión de residuos de la práctica real.
 
 ![Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P06/P06_12_gestion_residuos_colorantes.jpg)
 
@@ -277,15 +280,23 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No conseguí localizar todos los tipos de leucocitos durante la observación. | Algunos leucocitos se encuentran en menor proporción en la sangre o pueden no aparecer en los campos observados. | Observar más campos microscópicos y recorrer distintas zonas de la extensión. | Limitó la identificación de todos los tipos de leucocitos, pero pude reconocer los demás elementos formes. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 A partir de la preparación observada, indica qué células o estructuras celulares se tiñen, qué coloración presentan y por qué. Relaciona la coloración con la afinidad de los colorantes ácidos y básicos de May-Grünwald-Giemsa por los componentes celulares. Puedes considerar eritrocitos, núcleos, citoplasma, gránulos de granulocitos y plaquetas. Distingue lo observado directamente de la explicación teórica y no formules un diagnóstico individual.
 
+Durante la práctica pude identificar los elementos formes que aparecen en la siguiente tabla. La coloración descrita corresponde a las características habituales de estas células con la tinción de May-Grünwald-Giemsa. La explicación de su afinidad por los colorantes se basa en el fundamento teórico de la técnica.
+
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
+| Eritrocitos | Rosado. | La hemoglobina tiene afinidad por la eosina, que es un colorante ácido. |
+| Núcleos de los leucocitos | Violeta. | El ADN tiene afinidad por los colorantes básicos, como el azul de metileno y sus derivados. |
+| Neutrófilos | Núcleo violeta y citoplasma claro con gránulos finos. | Sus gránulos presentan afinidad por los componentes de la tinción combinada. |
+| Basófilos | Gránulos azul oscuro o violeta. | Sus gránulos contienen sustancias ácidas que tienen afinidad por los colorantes básicos. |
+| Monocitos | Núcleo violeta y citoplasma azul grisáceo. | Los ácidos nucleicos y el ARN tienen afinidad por los colorantes básicos. |
+| Linfocitos | Núcleo violeta oscuro y citoplasma azulado. | El ADN del núcleo y el ARN del citoplasma tienen afinidad por los colorantes básicos. |
+| Plaquetas | Tonos azulados y granulaciones violáceas. | La interacción de la eosina y los azures permite diferenciar sus granulaciones. |
 
 [Continúa la tabla si es necesario.]
 
@@ -293,7 +304,13 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 Concluye qué ventajas e inconvenientes observas en la tinción de May-Grünwald-Giemsa con respecto a la tinción de Giemsa. Basa la comparación en la preparación realizada, el contraste y la diferenciación de los elementos formes, la secuencia de trabajo y cualquier limitación o incidencia observada. Distingue tus observaciones de la información teórica.
 
-[Escribe aquí tu conclusión comparativa.]
+Con esta práctica he aprendido a realizar la tinción de May-Grünwald-Giemsa utilizando una extensión de sangre capilar propia. Aunque la práctica fue en grupo, realicé mi tinción individualmente.
+
+Durante la observación al microscopio pude diferenciar los eritrocitos, varios tipos de leucocitos y las plaquetas. La tinción me permitió reconocer las células por la forma del núcleo, el citoplasma y sus granulaciones.
+
+Desde el punto de vista teórico, una de las ventajas de May-Grünwald-Giemsa frente a Giemsa es que combina la fijación y la tinción inicial con una segunda tinción que favorece la diferenciación de las estructuras celulares. Como inconveniente, requiere más pasos y un mayor control de los tiempos y lavados.
+
+No conseguí identificar todos los tipos de leucocitos, por lo que sería conveniente observar más campos microscópicos. En general, esta práctica me ha servido para mejorar la identificación de los elementos formes de la sangre.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -301,33 +318,33 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Control del tiempo de fijación y tinción:** ¿Cómo afectó el tiempo exacto de exposición al colorante May-Grünwald (fijación con metanol) a la adherencia de la muestra o al contraste final?
 
-   [Respuesta del alumnado]
+   El tiempo de exposición al May-Grünwald es importante porque el metanol permite fijar las células al portaobjetos y evita que se desprendan durante los lavados. En mi preparación pude observar los elementos formes después de la tinción. Si el tiempo de fijación es insuficiente, parte de la muestra puede desprenderse. No puedo valorar por separado el efecto del tiempo exacto porque no realicé una comparación con otros tiempos de exposición.
 
 **2. Interpretación. Identificación de agregados plaquetarios vs. inclusiones:** Si detectas acumulaciones violáceas de pequeño tamaño, ¿qué características morfológicas o metodológicas te permiten diferenciar si se trata de agrupaciones plaquetarias reales o de un precipitado de azures de metileno?
 
-   [Respuesta del alumnado]
+   Para diferenciarlos me fijaría en el tamaño, la forma y la distribución. Las plaquetas presentan una estructura reconocible y pequeñas granulaciones violáceas, mientras que los precipitados del colorante suelen tener formas irregulares y tamaños diferentes. También observaría otros campos y ajustaría el enfoque para distinguirlos mejor.
 
 **3. Conclusiones. Nitidez de estructuras citoplasmáticas y nucleares:** ¿En qué elementos formes específicos o estructuras celulares se aprecia con mayor claridad la ventaja del efecto Romanowsky de la tinción combinada?
 
-   [Respuesta del alumnado]
+   Se aprecia principalmente en los leucocitos, ya que permite diferenciar el núcleo, el citoplasma y los gránulos. Por ejemplo, facilita reconocer el núcleo segmentado de los neutrófilos, el núcleo redondeado de los linfocitos y las granulaciones de los basófilos. También ayuda a diferenciar los eritrocitos y las plaquetas por su coloración y tamaño.
 
 **4. Aprendizaje y transferencia. Bioseguridad y gestión de residuos químicos:** ¿Qué hábito o medida de seguridad de la manipulación de metanol y colorantes es más eficaz para reducir riesgos ambientales y laborales?
 
-   [Respuesta del alumnado]
+   Considero importante utilizar los equipos de protección individual, trabajar en una zona bien ventilada y evitar el contacto directo con los colorantes. Al finalizar la práctica, depositamos los restos de colorantes en el recipiente destinado a residuos químicos, evitando verterlos al desagüe. También es importante mantener los envases cerrados cuando no se estén utilizando.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P06` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Trabajo en grupo con realización individual de la tinción. |
+| Modalidad y origen de evidencia | Práctica real realizada en el laboratorio del centro, con sangre capilar propia y fotografías de la práctica. |
+| Materiales, equipo o fuente usados | Portaobjetos, lanceta, capilar, cristalizador, puente de tinción, pipetas, May-Grünwald, Giemsa, agua destilada, microscopio óptico, aceite de inmersión y EPI. |
+| Controles | Observación de la extensión antes de teñir, cobertura de las preparaciones con el colorante, valoración de la coloración final y observación microscópica de los elementos formes. |
+| Resultado | Extensión sanguínea teñida mediante May-Grünwald-Giemsa en la que pude identificar eritrocitos, neutrófilos, basófilos, monocitos, linfocitos y plaquetas. |
+| Interpretación | Diferenciación de los elementos formes mediante su morfología y afinidad por los colorantes ácidos y básicos. |
+| Incidencias y acciones | No conseguí localizar todos los tipos de leucocitos. Como mejora, observaría más campos microscópicos. |
+| Ruta de residuos | Colorantes al recipiente de residuos químicos, material contaminado con sangre al contenedor de residuos biológicos y lancetas al contenedor de punzocortantes. |
+| Estado de entrega | Borrador. |
