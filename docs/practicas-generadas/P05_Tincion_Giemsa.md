@@ -251,7 +251,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05-8 H.jpeg`
 `
 - **Texto alternativo:** Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.
-- **Pie de foto:** En los campos microscópicos aportados se distinguen células compatibles con neutrófilos por la forma segmentada de su núcleo y linfocitos por su núcleo redondeado y de color violeta intenso. En el campo inferior izquierdo se observa otro leucocito, aunque no se distingue con suficiente claridad para identificarlo con seguridad. Las imágenes corresponden al panel aportado para esta práctica. Eosinófilos, basófilos y monocitos: No aplica como identificación confirmada.
+- **Pie de foto:** En los campos microscópicos aportados se distinguen células compatibles con neutrófilos por la forma segmentada de su núcleo y linfocitos por su núcleo redondeado y de color violeta intenso. En el campo inferior izquierdo se observa otro leucocito, aunque no se distingue con suficiente claridad para identificarlo con seguridad. Hay células que no han sido encontrada por falta de tiempo.
 - **Imagen del alumnado:** Panel de imágenes microscópicas aportadas.
 
 ![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05-8%20H.jpeg)
@@ -310,7 +310,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P05` |
-| Fecha | |
+| Fecha | 27/10/2026|
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento | Trabajo en grupo con realización individual de mi tinción. |
 | Modalidad y origen de evidencia | Ejecución real de la tinción de Giemsa y fotografías aportadas de la práctica. |
@@ -321,4 +321,4 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Interpretación | La tinción permitió diferenciar varias estructuras celulares gracias al contraste de colores. |
 | Incidencias y acciones | En algunas zonas las células estaban más juntas. Se propone observar los campos donde estén mejor separadas. |
 | Ruta de residuos | Separación de residuos químicos, biológicos, punzocortantes y urbanos según las instrucciones del centro. |
-| Estado de entrega | Borrador. |
+| Estado de entrega | Pendiente de revisar.- |
