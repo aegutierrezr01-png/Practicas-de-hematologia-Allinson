@@ -151,7 +151,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el kit, los recipientes, el microscopio y el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/P04_01_materiales.jpg)
+![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a81dd74c-a6b5-430d-9d40-9d0ece35e67d" />
 
 *Figura 1. Materiales y equipos previstos para la práctica; indica qué se utilizó realmente.*
 
@@ -162,7 +162,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../assets/P04/P04_02_extension_previa.jpg)
+![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../assets/P04/<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/d3f39e13-b449-46a6-8354-2ec8fadba006" />
 
 *Figura 2. Extensión sanguínea seca de P03, antes de iniciar la tinción.*
 
@@ -173,7 +173,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Indica en cuál de las tres soluciones se realiza la inmersión y el origen de la imagen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/P04_03_inmersion_colorante.jpg)
+![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a12e589b-b68f-4ed5-ba19-47ca7a90ee85" />
+
 
 *Figura 3. Inmersión del frotis en la solución indicada; identifica el colorante y la modalidad.*
 
@@ -184,7 +185,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Describe el aspecto general y la modalidad/origen de la imagen, sin atribuir hallazgos no observados.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/P04_04_extension_tenida.jpg)
+![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/<img width="1600" height="1333" alt="image" src="https://github.com/user-attachments/assets/7dec6428-221f-43a9-9193-7a332cb3c9b7" />
 
 *Figura 4. Aspecto general de la extensión teñida tras el secado.*
 
@@ -195,7 +196,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_05_eritrocito.jpg)
+![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/988c2d6e-150c-4434-9527-6e95f3371238" />
 
 *Figura 5. Eritrocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -206,7 +207,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_06_neutrofilo.jpg)
+![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e8077e1d-cd6e-49f5-94bb-4b4afdd48173" />
+
 
 *Figura 6. Neutrófilo en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -217,7 +219,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_07_basofilo.jpg)
+![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8213962c-47f8-4df7-9f02-73b9d5acb828" />
 
 *Figura 7. Basófilo en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -228,7 +230,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_08_eosinofilo.jpg)
+![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1297" height="1600" alt="image" src="https://github.com/user-attachments/assets/261c7a56-5347-4040-bece-193b97588081" />
+
 
 *Figura 8. Eosinófilo en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -239,7 +242,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_09_monocito.jpg)
+![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f477700a-66dd-4ab0-ba3f-153d8eb50c1d" />
+)
 
 *Figura 9. Monocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -250,7 +254,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_10_linfocito.jpg)
+![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/60f87e63-7d05-4f83-b80b-4db6709cee9b" />
 
 *Figura 10. Linfocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -261,7 +265,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** [Identifica el origen/modalidad; añade aumento o escala solo si se conocen.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_11_plaqueta.jpg)
+![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/3c85ff9d-23c7-4009-ba5b-45004d7fe432" />
 
 *Figura 11. Plaqueta en la extensión observada; identifica el origen de la microfotografía.*
 
