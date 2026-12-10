@@ -123,14 +123,14 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Allison Gutiérrez Rodríguez.
-- **Fecha real de realización:**
-- **Grupo:**
+- **Fecha real de realización:**27/10/2026
+- **Grupo:** grupo 1.
 - **Pareja de trabajo, si procede:**
 - **Rol o tarea principal:** Participé en la preparación del material y de la solución de Giemsa junto con mi grupo. Realicé la tinción de mi extensión sanguínea de forma individual.
 - **Modalidad realmente realizada:** Práctica real de tinción de Giemsa. Trabajamos en grupo, pero cada uno realizó su propia tinción.
 - **Origen de la sangre:** Sangre capilar propia.
-- **Anticoagulante:** No consta.
-- **Código no identificativo del frotis P03:**
+- **Anticoagulante:** Sangre propiaa.
+- **Código no identificativo del frotis P03:* P05
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
