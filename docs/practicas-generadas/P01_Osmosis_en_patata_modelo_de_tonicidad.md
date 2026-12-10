@@ -187,7 +187,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Registro de la masa inicial de cada grupo y colocación de tres porciones en cada recipiente, cubiertas por el medio correspondiente.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01/<img width="1280" height="1600" alt="image" src="https://github.com/user-attachments/assets/422991d3-4b13-4edc-a74b-f1343f029ab8" />
+![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01
 )
 
 *Figura 3. Grupos identificados al inicio de la inmersión en agua destilada y NaCl al 5 %.*
@@ -199,8 +199,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/<img width="1280" height="1600" alt="image" src="https://github.com/user-attachments/assets/201fe64a-a092-4d8c-a0f2-934f14000d47" />
-)
+![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb5358b7-7562-40f4-bb7c-7a103fbbf1a3" />
+
 
 *Figura 4. Pesada final de los grupos, manteniendo separados los dos medios.*
 
@@ -211,8 +211,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Comparación de los grupos tras la inmersión y de sus masas iniciales y finales; anota el cambio observado sin extrapolarlo fuera del modelo vegetal.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/<img width="1600" height="550" alt="image" src="https://github.com/user-attachments/assets/c23de872-f1a3-4687-87c8-20f0dff2cd5e" />
-)
+![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/79a7c049-55d8-4cc0-80f5-20b6937263a1" />
 
 *Figura 5. Resultado final de ambas condiciones y evidencia usada para la comparación.*
 
