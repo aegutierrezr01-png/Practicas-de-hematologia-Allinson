@@ -101,14 +101,14 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Tinción real supervisada / demostración / imagen docente; describe]
-- **Origen de la muestra:** [Muestra residual cedida para docencia por el Banco de Sangre de Extremadura / sangre capilar propia / frotis docente]
-- **Código no identificativo y anticoagulante:** [Completa lo que conste, sin copiar datos personales o clínicos]
+- **Nombre y apellidos:** Allison Gutiérrez Rodríguez
+- **Fecha real de realización:** 
+- **Grupo:** 
+- **Pareja de trabajo, si procede:** Trabajo en grupo, con tinción individual.
+- **Rol o tarea principal:** Realicé mi propia extensión sanguínea, apliqué la tinción de Wright y observé las células sanguíneas al microscopio.
+- **Modalidad realmente realizada:** Tinción real realizada en el laboratorio. Compartimos los materiales en grupo, pero cada una realizó su tinción de forma individual.
+- **Origen de la muestra:** Sangre capilar propia.
+- **Código no identificativo y anticoagulante:** Sangre capilar aplicada directamente sobre el portaobjetos, sin anticoagulante.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -118,15 +118,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | Portaobjetos, extensor, micropipeta, pipetas Pasteur, puente de tinción, cristalizador, vaso de precipitados y frasco lavador. |
+| Equipos | Microscopio óptico. |
+| Reactivos/materiales | Colorante de Wright, tampón, sangre capilar propia, lanceta, material de cura, bata y guantes. |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Material desechable contaminado con sangre. | Biológico. |
+| Lanceta utilizada para la punción capilar. | Punzocortante. |
+| Restos de colorante de Wright y líquidos de lavado. | Químico. |
 
 Gestiona las soluciones de Wright y los líquidos de lavado como residuo químico según sus FDS y la ruta indicada por el centro; la tabla anterior no sustituye esa instrucción.
 
@@ -138,9 +138,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Microscopio/objetivos empleados; temporización y pH/dilución conforme al inserto, etiqueta o instrucciones del fabricante] |
-| Características del producto o resultado final | [Aspecto del frotis teñido: contraste, fondo, precipitados y conservación celular; origen de muestra, modalidad y limitaciones] |
+| Cálculos (si procede) | La proporción de referencia indicada en el procedimiento es 1:1, es decir, una parte de colorante de Wright por una parte de tampón. |
+| Configuración de equipos (si procede) | Utilicé el microscopio óptico para observar la extensión teñida y diferenciar las células sanguíneas. |
+| Características del producto o resultado final | La extensión de sangre capilar propia presentó una coloración rosada y violeta después de la tinción. Durante la observación microscópica pude distinguir diferentes células sanguíneas. La observación se realizó con finalidad didáctica. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -150,8 +150,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos preparados para la tinción de Wright.
-- **Pie de foto:** [Identifica el colorante, el tampón, los recipientes y el microscopio; indica el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Materiales preparados antes de comenzar la práctica. Se observa el colorante de Wright, los recipientes, el puente de tinción, el cristalizador, la micropipeta y los portaobjetos. El microscopio se utilizó posteriormente y no aparece en esta imagen.
+- **Imagen del alumnado:** Fotografía propia tomada durante la práctica.
 
 ![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/70b7a5e5-4408-4387-86b7-cce7e600843d" />
 
@@ -161,8 +161,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea seca antes de aplicar la tinción de Wright.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Extensión realizada con mi propia sangre capilar sobre un portaobjetos antes de aplicar el colorante de Wright.
+- **Imagen del alumnado:** Fotografía propia de mi extensión sanguínea.
 
 ![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/88baf105-3f6d-46b2-90cc-4126ab833eea" />
 
@@ -172,8 +172,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_03_primera_fase.jpg`
 - **Texto alternativo:** Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.
-- **Pie de foto:** [Indica el momento del procedimiento y el tiempo aplicado según las instrucciones del fabricante.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Aplicación del colorante de Wright con una pipeta Pasteur, cubriendo la extensión sanguínea durante la primera fase de la tinción.
+- **Imagen del alumnado:** Fotografía propia tomada durante mi tinción individual.
 
 ![Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.](../assets/P07/<img width="1073" height="1600" alt="image" src="https://github.com/user-attachments/assets/99906b2f-baac-4921-8d41-2f9a066361e7" />
 
@@ -183,8 +183,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_04_mezcla_colorante_tampon.jpg`
 - **Texto alternativo:** Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.
-- **Pie de foto:** [Indica los volúmenes y el tiempo solo si coinciden con el inserto, la etiqueta o las instrucciones del fabricante.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Aplicación de la mezcla de Wright y tampón sobre mi extensión sanguínea, utilizando una pipeta Pasteur y el puente de tinción.
+- **Imagen del alumnado:** Fotografía propia tomada durante la realización individual de la tinción.
 
 ![Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.](../assets/P07/<img width="1035" height="1600" alt="image" src="https://github.com/user-attachments/assets/dfaa6237-a95b-4e7a-886e-7158c4d522be" />
 
@@ -194,8 +194,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_05_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea seca después de completar la tinción de Wright.
-- **Pie de foto:** [Describe el aspecto general y la modalidad/origen; no formules diagnósticos.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Resultado final de mi extensión de sangre capilar después de realizar la tinción de Wright. Se aprecia una coloración rosada con tonalidades violetas.
+- **Imagen del alumnado:** Fotografía propia del resultado de mi tinción.
 
 ![Extensión sanguínea seca después de completar la tinción de Wright.](../assets/P07/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/c5953714-9348-48ee-9ec4-a26e9e93084c" />
 
@@ -205,8 +205,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_06_eritrocito.jpg`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eritrocitos identificados durante la observación microscópica de mi extensión sanguínea teñida con Wright.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/851cd0ff-a7c8-4e96-8360-f322d80880af" />
 
@@ -217,8 +217,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_07_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe los rasgos morfológicos y la coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Neutrófilo identificado durante la observación de la extensión teñida con Wright. Para reconocerlo me fijé en las características del núcleo y del citoplasma. El núcleo segmentado es uno de sus rasgos característicos.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/84dc9604-c570-4d7c-9487-11a4d2469c91" />
 
@@ -229,8 +229,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración de los gránulos observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eosinófilo identificado durante la observación microscópica. Sus características principales son el núcleo bilobulado y los gránulos de color anaranjado o rojizo.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2290483b-b6b4-4afe-a659-e21ef87d95ae" />
 
@@ -240,8 +240,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_09_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración de los gránulos observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Basófilo identificado durante la observación microscópica de la extensión teñida. Se caracteriza por presentar gránulos de color violeta oscuro que pueden dificultar la visualización del núcleo.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b615e361-c633-411e-bef9-254b1acad190" />
 
@@ -251,8 +251,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_10_monocito.jpg`
 - **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración observadas; indica la procedencia/modalidad y evita inferencias diagnósticas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Monocito identificado durante la observación microscópica. Para diferenciarlo tuve en cuenta su tamaño, la forma del núcleo y la cantidad de citoplasma. Su núcleo suele presentar forma arriñonada y su citoplasma una tonalidad gris azulada.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Monocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/fa5028ac-93df-469a-a522-a4af533cf507" />
 
@@ -263,8 +263,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_11_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe la morfología y coloración observadas; indica la procedencia/modalidad y evita inferencias diagnósticas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Linfocito identificado durante la observación de la extensión sanguínea. Sus rasgos característicos son el núcleo redondeado de color violeta y el citoplasma de tonalidad azulada.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/533ad58b-068f-4839-b8d6-67c308ef66d8" />
 
@@ -274,8 +274,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_12_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en una extensión sanguínea teñida con Wright.
-- **Pie de foto:** [Describe el aspecto y coloración observados; indica la procedencia/modalidad y evita inferencias diagnósticas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Plaqueta identificada durante la observación microscópica. Las plaquetas son fragmentos celulares de pequeño tamaño que presentan una coloración violácea y se diferencian de los eritrocitos por su tamaño y aspecto.
+- **Imagen del alumnado:** Microfotografía de la práctica.
 
 ![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/7afb85e8-abee-4e7f-9932-35416492ae76" />
 
@@ -285,8 +285,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 - **Archivo previsto:** `../assets/P07/P07_13_gestion_residuos.jpg`
 - **Texto alternativo:** Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.
-- **Pie de foto:** [Documenta la gestión de residuos sin mostrar datos personales ni prácticas inseguras; indica el origen/modalidad.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Eliminación de los restos del colorante de Wright en el recipiente destinado a residuos químicos del laboratorio, utilizando guantes durante su manipulación.
+- **Imagen del alumnado:** Fotografía propia tomada al finalizar la práctica.
 
 ![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/<img width="1274" height="734" alt="image" src="https://github.com/user-attachments/assets/75b0c14a-b8dc-40c9-9b46-fa86621afdfc" />
 
@@ -296,19 +296,25 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Diferencias en la intensidad de la coloración entre algunas zonas de la extensión. | Diferencias en el grosor de la extensión o en la distribución del colorante. | Seleccionar una zona adecuada del frotis para realizar la observación microscópica. | Pude realizar la observación e identificar diferentes células sanguíneas. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la utilidad y los límites de una tinción hematológica y comparar preparaciones con trazabilidad de reactivo y origen. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción de Wright me permitió observar las diferentes células presentes en mi extensión de sangre capilar. Después de la tinción, la extensión presentó tonalidades rosadas y violetas. Durante la observación al microscopio pude identificar diferentes tipos de células sanguíneas.
+
+Para diferenciarlas tuve en cuenta el tamaño, la forma del núcleo, el citoplasma y la presencia de gránulos. También es importante elegir una zona adecuada de la extensión, ya que el grosor y la distribución del colorante pueden dificultar la observación.
+
+Esta práctica me permitió comprender la utilidad de la tinción de Wright para estudiar la morfología celular, sin realizar ningún diagnóstico.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+Considero que he alcanzado el objetivo de la práctica, ya que conseguí realizar mi propia tinción de Wright y observar diferentes células sanguíneas al microscopio. Aunque trabajamos en grupo, cada una realizó su tinción de manera individual.
+
+Las fotografías muestran las distintas fases del procedimiento y el resultado final. He aprendido que la preparación de la extensión, los tiempos de tinción y el lavado son importantes para conseguir una buena observación de las células. La práctica tuvo una finalidad de aprendizaje y no de diagnóstico.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -316,33 +322,33 @@ Responde individualmente y relaciona cada respuesta con observaciones, resultado
 
 **1. Procedimiento. Tiempos y dilución:** ¿Qué efecto podría tener sobre la tinción apartarse de los tiempos o de la proporción colorante:tampón indicados por el fabricante? Justifica tu respuesta con el resultado observado.
 
-   [Respuesta del alumnado]
+   Si dejamos actuar el colorante demasiado tiempo, las células pueden quedar muy oscuras, mientras que si lo dejamos poco tiempo pueden quedar demasiado claras. Una proporción incorrecta de colorante y tampón también puede alterar la coloración. En mi práctica obtuve una extensión con tonalidades rosadas y violetas que me permitió observar diferentes células sanguíneas.
 
 **2. Interpretación. Precipitado o estructura celular:** Si observas partículas o un fondo teñido, ¿qué criterios de la preparación, el lavado y el colorante revisarías antes de interpretarlos como estructuras celulares?
 
-   [Respuesta del alumnado]
+   Revisaría que el portaobjetos estuviera limpio, que la extensión estuviera seca antes de teñirla y que el colorante no presentara precipitados. También comprobaría que el lavado fuera adecuado para retirar el exceso de colorante. De esta manera evitaría confundir los restos de colorante con estructuras celulares.
 
 **3. Conclusiones. Comparación de tinciones:** ¿Qué diferencia observable encuentras entre Wright y otra tinción hematológica trabajada? ¿Qué limitaciones impiden atribuirla únicamente al colorante?
 
-   [Respuesta del alumnado]
+   En la tinción de Wright obtuve tonalidades rosadas y violetas. Al igual que en otras tinciones hematológicas, como Giemsa, estas tonalidades permiten diferenciar las estructuras celulares. Las diferencias de intensidad no dependen únicamente del colorante, sino también del grosor de la extensión, los tiempos de tinción, el pH y el lavado.
 
 **4. Aprendizaje y transferencia. Bioseguridad y residuos:** ¿Qué medida aplicarías para reducir la exposición a sangre, lancetas y colorantes, y cómo separarías los residuos generados?
 
-   [Respuesta del alumnado]
+   Utilizaría bata y guantes durante toda la práctica y manipularía la sangre y los colorantes con cuidado para evitar salpicaduras. Desecharía la lanceta en el contenedor de punzocortantes, el material contaminado con sangre en el recipiente de residuos biológicos y los restos de colorante en el contenedor de residuos químicos, como hicimos al finalizar la práctica.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P07` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha |  |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Trabajo en grupo con realización individual de la tinción. |
+| Modalidad y origen de evidencia | Tinción real de sangre capilar propia y fotografías de la práctica. |
+| Materiales, equipo o fuente usados | Colorante de Wright, tampón, portaobjetos, extensor, pipetas, puente de tinción, cristalizador y microscopio óptico. |
+| Controles | Observación del aspecto de la extensión antes y después de la tinción, diferenciación celular y utilización de bata y guantes. |
+| Resultado | Extensión teñida con tonalidades rosadas y violetas que permitió la observación de diferentes células sanguíneas. |
+| Interpretación | La tinción de Wright permite diferenciar las células sanguíneas según sus características morfológicas y su coloración. |
+| Incidencias y acciones | Selección de una zona adecuada de la extensión para facilitar la observación microscópica. |
+| Ruta de residuos | Separación de residuos biológicos, punzocortantes y químicos en sus respectivos recipientes. |
+| Estado de entrega | Borrador |
