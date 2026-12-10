@@ -187,7 +187,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
+![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/82447572-fd09-4355-a391-215afb0e19ba" />
 
 *Figura 5. Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -198,7 +198,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
+![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/66e918b6-6080-47e6-bb4b-322e675b99e4" />
+
 
 *Figura 6. Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -220,7 +221,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
+![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/2fbc39c0-70f5-4c0a-924d-9a4f11a65c22" />
+
 
 *Figura 8. Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -231,7 +233,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
+![Monocito observado en la extensión sanguínea teñida.](../assets/P06/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/1d93775a-2c71-44ec-ac72-fe7a88c9fab7" />
+
 
 *Figura 9. Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -242,7 +245,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
+![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8eff1853-5d65-4fb9-9ccb-2071135bf291" />
+
 
 *Figura 10. Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -253,7 +257,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
+![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f57386f7-80a4-4f08-b602-da6dd5bd7442" />
+
 
 *Figura 11. Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
