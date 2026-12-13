@@ -126,7 +126,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 |---|---|
 | Instrumental | Cámara Improved Neubauer, cubreobjetos específico, micropipetas, puntas, tubos y gradilla. |
 | Equipos | Microscopio óptico Motic. |
-| Reactivos/materiales | Sangre con EDTA del Banco de Sangre, diluyente, bata y guantes. |
+| Reactivos/materiales | Sangre con EDTA del Banco de Sangre, diluyente (Hayem), bata y guantes. |
 
 | Residuo previsto | Tipo |
 |---|---|
