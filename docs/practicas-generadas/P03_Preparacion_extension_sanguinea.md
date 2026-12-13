@@ -157,7 +157,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
 - **Pie de foto:** Antes de comenzar preparé el puesto de trabajo y coloqué los portaobjetos, la muestra de sangre en la gradilla, el alcohol y el resto del material necesario. En la imagen se observa el material organizado para realizar la extensión.
 - **Imagen del alumnado:** Fotografía propia de la preparación inicial de la práctica individual, incluida arriba.
-
+-![Materiales y preparación inicial](../assets/P03/P03_01_preparacion.jpg)
 *Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
 
 ### Imagen 2 — Portaobjetos correctamente rotulado
@@ -166,6 +166,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
 - **Pie de foto:** Rotulé el portaobjetos antes de añadir la sangre con el código P03, la fecha 15/10/2026 y la inicial de mi nombre. De esta manera podía identificar mi preparación y evitar confusiones.
 - **Imagen del alumnado:** Fotografía propia del portaobjetos rotulado durante la práctica individual, incluida arriba.
+- ![Portaobjetos correctamente rotulado](../assets/P03/P03_02_identificacion.jpg)
 
 *Figura 2. Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.*
 
