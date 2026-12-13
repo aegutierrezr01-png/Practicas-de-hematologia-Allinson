@@ -173,7 +173,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
 - **Pie de foto:** Materiales que utilizamos durante la práctica: portaobjetos con las extensiones sanguíneas, colorante de Giemsa, fijador, cristalizador, puente de tinción, pipetas, tubo de ensayo, gradilla y frasco lavador. También utilizamos el microscopio óptico para la observación final. Fotografía de la práctica realizada en grupo.
-- **Imagen del alumnado:** <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/17e4c39a-e472-49aa-a6fb-c8c0e5abd3c6" />
+- **Imagen del alumnado:**  [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
@@ -254,7 +254,8 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Pie de foto:** En los campos microscópicos aportados se distinguen células compatibles con neutrófilos por la forma segmentada de su núcleo y linfocitos por su núcleo redondeado y de color violeta intenso. En el campo inferior izquierdo se observa otro leucocito, aunque no se distingue con suficiente claridad para identificarlo con seguridad. Hay células que no han sido encontrada por falta de tiempo.
 - **Imagen del alumnado:** Panel de imágenes microscópicas aportadas.
 
-![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05-8%20H.jpeg)
+![Panel de neutrófilos, eosinófilos, basófilos, monocitos y linfocitos observados en extensiones teñidas con Giemsa.](../assets/P05/P05_08_leucocitos.jpg)
+
 *Figura 8. Leucocitos observados; registra los tipos identificables y el origen de cada imagen.*
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
