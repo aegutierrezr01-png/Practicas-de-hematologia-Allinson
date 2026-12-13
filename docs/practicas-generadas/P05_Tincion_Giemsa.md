@@ -173,8 +173,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 - **Archivo previsto:** `../assets/P05/P05_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos previstos para la tinción de Giemsa.
 - **Pie de foto:** Materiales que utilizamos durante la práctica: portaobjetos con las extensiones sanguíneas, colorante de Giemsa, fijador, cristalizador, puente de tinción, pipetas, tubo de ensayo, gradilla y frasco lavador. También utilizamos el microscopio óptico para la observación final. Fotografía de la práctica realizada en grupo.
-- **Imagen del alumnado:**  [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Imagen del alumnado:**  Fotografía de los materiales utilizados durante la práctica en grupo.
 
 ![Materiales y equipos previstos para la tinción de Giemsa.](../assets/P05/P05_01_materiales.jpg)
 
