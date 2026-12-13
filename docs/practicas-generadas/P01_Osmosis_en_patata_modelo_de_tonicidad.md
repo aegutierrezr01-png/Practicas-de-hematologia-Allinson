@@ -163,8 +163,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Preparación de 100 mL de disolución de NaCl al 5 % (m/v) y rotulado de ambos medios: agua destilada (hipotónico) y NaCl (hipertónico).
 - **Imagen del alumnado:** Fotografía propia de la práctica en grupo. Se documenta la preparación del material y de los medios utilizados para realizar la comparación.
 
-![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/<img width="1600" height="1143" alt="image" src="https://github.com/user-attachments/assets/12080a01-1f6b-4622-a07c-3c2b7d805d53" />
-)
+![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/P01_01_preparacion_medios.jpg)
 
 *Figura 1. Medios preparados y rotulados antes de iniciar la comparación.*
 
@@ -174,9 +173,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.
 - **Pie de foto:** Corte con bisturí o cuchilla y regla de seis porciones de patata sin piel, con dimensiones aproximadas de 3 × 3 × 0,8 cm.
 - **Imagen del alumnado:** Evidencia de la preparación de las porciones de patata. Es importante que tengan unas dimensiones similares para poder comparar los cambios de masa en ambos medios.
-
-![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/<img width="1600" height="549" alt="image" src="https://github.com/user-attachments/assets/0628d8ea-0cdf-4975-8916-e1232fec5eb8" />
-
+![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/P01_02_corte_porciones.jpg)
 
 *Figura 2. Porciones prismáticas cortadas y listas para agruparse por condición.*
 
@@ -187,9 +184,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Registro de la masa inicial de cada grupo y colocación de tres porciones en cada recipiente, cubiertas por el medio correspondiente.
 - **Imagen del alumnado:** No aplica. No he podido recuperar la fotografía de esta fase, pero conservo las anotaciones de las masas iniciales: 14,65 g para el medio hipertónico y 15,93 g para el medio hipotónico.
 
-![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01
-)
-
+![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01/P01_03_pesada_inmersion.jpg)
 *Figura 3. Grupos identificados al inicio de la inmersión en agua destilada y NaCl al 5 %.*
 
 ### Imagen 4 — Retirada y pesada final
@@ -199,7 +194,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
 - **Imagen del alumnado:** Registro de las masas finales de nuestra práctica. Obtuvimos 10,62 g en el medio hipertónico y 13,86 g en el medio hipotónico. Estos valores se conservan en las anotaciones del grupo.
 
-![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb5358b7-7562-40f4-bb7c-7a103fbbf1a3" />
+![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/P01_04_retirada_pesada_final.jpg)
 
 
 *Figura 4. Pesada final de los grupos, manteniendo separados los dos medios.*
@@ -211,7 +206,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Comparación de los grupos tras la inmersión y de sus masas iniciales y finales; anota el cambio observado sin extrapolarlo fuera del modelo vegetal.
 - **Imagen del alumnado:** Comparación de los resultados a partir de nuestras anotaciones. La pérdida de masa fue mayor en las porciones sumergidas en la disolución de NaCl al 5 % que en las sumergidas en agua destilada.
 
-![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/79a7c049-55d8-4cc0-80f5-20b6937263a1" />
+![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/P01_05_comparacion_resultados.jpg)
 
 *Figura 5. Resultado final de ambas condiciones y evidencia usada para la comparación.*
 
