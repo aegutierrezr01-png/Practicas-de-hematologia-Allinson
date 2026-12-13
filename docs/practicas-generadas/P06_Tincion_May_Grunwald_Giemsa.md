@@ -190,8 +190,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Durante la observación de mi extensión pude identificar eritrocitos. Se reconocen por su forma redondeada, ausencia de núcleo y coloración rosada, generalmente con una zona central más clara.
 - **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
-![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/82447572-fd09-4355-a391-215afb0e19ba" />
-
+![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
 *Figura 5. Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
 ### Imagen 6 — Neutrófilo
@@ -201,8 +200,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Durante la observación microscópica identifiqué un neutrófilo. Sus características principales son el núcleo segmentado de color violeta y el citoplasma claro con gránulos finos, que permiten diferenciarlo de otros leucocitos.
 - **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
-![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/66e918b6-6080-47e6-bb4b-322e675b99e4" />
 
+![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
 
 *Figura 6. Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -224,7 +223,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Durante la observación microscópica identifiqué un basófilo. Se caracteriza por presentar gránulos gruesos de color azul oscuro o violeta, que pueden dificultar la visualización del núcleo.
 - **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
-![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/2fbc39c0-70f5-4c0a-924d-9a4f11a65c22" />
+![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
 
 
 *Figura 8. Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
@@ -236,7 +235,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Durante la observación microscópica identifiqué un monocito. Es un leucocito de mayor tamaño que presenta normalmente un núcleo arriñonado de color violeta y un citoplasma abundante de tono azul grisáceo.
 - **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
-![Monocito observado en la extensión sanguínea teñida.](../assets/P06/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/1d93775a-2c71-44ec-ac72-fe7a88c9fab7" />
+![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
 
 
 *Figura 9. Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
@@ -248,8 +247,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Durante la observación microscópica identifiqué un linfocito. Se reconoce por su núcleo redondeado de color violeta oscuro, que ocupa gran parte de la célula, y por la pequeña cantidad de citoplasma azulado que lo rodea.
 - **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
-![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8eff1853-5d65-4fb9-9ccb-2071135bf291" />
-
+![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
 
 *Figura 10. Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad; evita inferencias diagnósticas.*
 
@@ -260,7 +258,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Durante la observación microscópica también pude identificar plaquetas. Son fragmentos celulares de pequeño tamaño, sin núcleo y con granulaciones violáceas, mucho más pequeños que los eritrocitos.
 - **Imagen del alumnado:** Evidencia de la observación microscópica de la práctica real.
 
-![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f57386f7-80a4-4f08-b602-da6dd5bd7442" />
+![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
 
 
 *Figura 11. Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad; evita inferencias diagnósticas.*
