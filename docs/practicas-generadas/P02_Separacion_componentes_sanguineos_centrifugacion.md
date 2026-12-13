@@ -171,8 +171,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Muestra docente codificada y material preparado antes de la centrifugación; no deben aparecer etiquetas, nombres ni números de donación.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e0433f3b-7fb5-4aec-b35c-e04f68c704cf" />
-
+![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/P02_01_muestra_puesto.jpg)
 
 *Figura 1. Preparación de la muestra docente y el puesto, con cualquier dato del donante fuera de encuadre.*
 
@@ -183,8 +182,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Verificación previa de integridad y compatibilidad del tubo de 16 × 100 mm, el adaptador y el rotor; identifica si los parámetros proceden del PNT local o de la referencia OMS.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.](../assets/P02/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ccda6e56-a8f4-48af-bc66-323fe40c476a" />
 
+![Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.](../assets/P02/P02_02_comprobacion_equipo.jpg)
 
 *Figura 2. Equipo y tubo comprobados antes del giro; protege cualquier identificador de la muestra.*
 
@@ -195,7 +194,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Carga equilibrada según el manual del equipo; registra si la RCF y el tiempo proceden del PNT local o del protocolo OMS, sin fotografiar identificadores.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.](../assets/P02/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/13bdbd96-99e9-49d7-8323-b9ead3a48a5a" />
+!![Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.](../assets/P02/P02_03_carga_centrifuga.jpg)
 
 
 *Figura 3. Disposición equilibrada inmediatamente antes del ciclo establecido por el PNT local o, si no existe, por el protocolo OMS.*
@@ -207,8 +206,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Aspecto de las fases después de detenerse el rotor; la capa leucoplaquetaria puede ser muy fina o no distinguirse con claridad.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Tubo cerrado tras el giro con plasma, interfaz leucoplaquetaria si es visible y eritrocitos sedimentados.](../assets/P02/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2e455ff5-bf48-4c0f-b651-0f0dece04c94" />
-
+[Tubo cerrado tras el giro con plasma, interfaz leucoplaquetaria si es visible y eritrocitos sedimentados.](../assets/P02/P02_04_fases_separadas.jpg)
 *Figura 4. Fases observadas en el tubo primario sin agitar ni abrirlo para la fotografía.*
 
 ### Imagen 5 — Trasvase docente del plasma
@@ -218,8 +216,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Pie de foto:** Plasma transferido al tubo secundario con el mismo código anónimo; la pipeta se detuvo antes de aspirar la capa leucoplaquetaria o los eritrocitos.
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
-![Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.](../assets/P02/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/f0989290-aec3-4874-b72c-7416611bcdae" />
-
+![Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.](../assets/P02/P02_05_trasvase_plasma.jpg)
 
 *Figura 5. Resultado del trasvase y correspondencia entre tubo secundario y código anónimo.*
 
