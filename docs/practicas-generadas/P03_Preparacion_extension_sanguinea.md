@@ -152,7 +152,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 1 — Materiales y preparación inicial
 
-- **Archivo previsto:** `../assets/P03/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/060fdb46-816f-4d24-85ab-f6e7b8fdb55d" />
+- **Archivo previsto:**`../assets/P03/P03_01_preparacion.jpg`
 
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
 - **Pie de foto:** Antes de comenzar preparé el puesto de trabajo y coloqué los portaobjetos, la muestra de sangre en la gradilla, el alcohol y el resto del material necesario. En la imagen se observa el material organizado para realizar la extensión.
@@ -162,8 +162,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 2 — Portaobjetos correctamente rotulado
 
-- **Archivo previsto para el alumnado:** `../assets/P03/<img width="949" height="1600" alt="image" src="https://github.com/user-attachments/assets/35b8b64f-28ca-45e1-81e2-8bcf9f3843b3" />
-
+- **Archivo previsto para el alumnado:** `../assets/P03/P03_02_identificacion.jpg`
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
 - **Pie de foto:** Rotulé el portaobjetos antes de añadir la sangre con el código P03, la fecha 15/10/2026 y la inicial de mi nombre. De esta manera podía identificar mi preparación y evitar confusiones.
 - **Imagen del alumnado:** Fotografía propia del portaobjetos rotulado durante la práctica individual, incluida arriba.
@@ -172,8 +171,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 3 — Gota de sangre en el portaobjetos
 
-- **Archivo previsto para el alumnado:** `../assets/P03/<img width="1600" height="1202" alt="image" src="https://github.com/user-attachments/assets/88908400-de1f-45d1-948a-c9aca6963e02" />
-
+- **Archivo previsto para el alumnado:** `../assets/P03/P03_03_gota_porta.jpg`
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
 - **Pie de foto:** Coloqué una pequeña gota de sangre cerca de uno de los extremos del portaobjetos, dejando espacio suficiente para deslizar el extensor. El tamaño y la posición de la gota son importantes para evitar que la extensión quede demasiado gruesa.
 - **Imagen del alumnado:** Fotografía aportada de la colocación de la gota durante la práctica individual, incluida arriba.
@@ -182,8 +180,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 4 — Colocación y angulación del extensor
 
-- **Archivo previsto para el alumnado:** `../assets/P03/<img width="1320" height="1170" alt="image" src="https://github.com/user-attachments/assets/9adbd672-359c-42f0-887b-ca2aff83b984" />
-
+- **Archivo previsto para el alumnado:** `../assets/P03/P03_04_angulacion_extensor.jpg`
 - **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
 - **Pie de foto:** En este paso coloqué el portaobjetos extensor inclinado sobre la gota de sangre para distribuirla por su borde y realizar la extensión. En la imagen también se observa el uso de bata y guantes durante el procedimiento.
 - **Imagen del alumnado:** Fotografía propia del procedimiento realizado durante la práctica individual, incluida arriba.
@@ -192,7 +189,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 ### Imagen 5 — Extensión final obtenida
 
-- **Archivo previsto para el alumnado:** `../assets/P03/<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a9150e4-1d12-4597-bcdd-7d830fcaf5c5" />
+- **Archivo previsto para el alumnado:**`../assets/P03/P03_05_extension_final.jpg`
 
 - **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
 - **Pie de foto:** Resultado final de la extensión sanguínea. Se observa una zona de mayor grosor y otra más fina hacia el extremo. También quedó un pequeño resto de sangre en la zona inicial. Aunque conseguí extender la muestra, podría mejorar la uniformidad y la forma del borde final.
