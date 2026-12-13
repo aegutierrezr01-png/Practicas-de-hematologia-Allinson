@@ -176,6 +176,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
 - **Pie de foto:** Coloqué una pequeña gota de sangre cerca de uno de los extremos del portaobjetos, dejando espacio suficiente para deslizar el extensor. El tamaño y la posición de la gota son importantes para evitar que la extensión quede demasiado gruesa.
 - **Imagen del alumnado:** Fotografía aportada de la colocación de la gota durante la práctica individual, incluida arriba.
+- ![Gota de sangre en el portaobjetos](../assets/P03/P03_03_gota_porta.jpg)
 
 *Figura 3. Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.*
 
@@ -185,6 +186,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Vista lateral del portaobjetos extensor inclinado entre 30 y 45 grados, con su borde en contacto con la gota del porta base.
 - **Pie de foto:** En este paso coloqué el portaobjetos extensor inclinado sobre la gota de sangre para distribuirla por su borde y realizar la extensión. En la imagen también se observa el uso de bata y guantes durante el procedimiento.
 - **Imagen del alumnado:** Fotografía propia del procedimiento realizado durante la práctica individual, incluida arriba.
+- ![Colocación y angulación del extensor](../assets/P03/P03_04_angulacion_extensor.jpg)
 
 *Figura 4. Observa cómo se apoya el borde del extensor sobre la gota con un ángulo de 30–45°.*
 
@@ -195,6 +197,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Extensión sanguínea seca en cuña obtenida por el alumno, fotografiada completa para mostrar su cuerpo y borde de pluma.
 - **Pie de foto:** Resultado final de la extensión sanguínea. Se observa una zona de mayor grosor y otra más fina hacia el extremo. También quedó un pequeño resto de sangre en la zona inicial. Aunque conseguí extender la muestra, podría mejorar la uniformidad y la forma del borde final.
 - **Imagen del alumnado:** Fotografía aportada del resultado final de la práctica individual, incluida arriba.
+- ![Extensión final obtenida](../assets/P03/P03_05_extension_final.jpg)
 
 *Figura 5. Describe la extensión real obtenida y documenta sus características y defectos.*
 
