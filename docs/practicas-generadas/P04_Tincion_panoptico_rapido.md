@@ -262,8 +262,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** Las plaquetas son fragmentos celulares sin núcleo, de tamaño mucho menor que los eritrocitos y con pequeños gránulos de color violáceo.
 - **Imagen del alumnado:** Imagen adjunta.
 
-![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/3c85ff9d-23c7-4009-ba5b-45004d7fe432" />
-
+![Plaqueta observada en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_11_plaqueta.jpg)
 *Figura 11. Plaqueta en la extensión observada; identifica el origen de la microfotografía.*
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
