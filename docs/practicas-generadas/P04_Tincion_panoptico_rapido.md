@@ -151,7 +151,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** Fotografía propia de los materiales que preparamos para la tinción. Se observan los tres recipientes con el fijador, la eosina y el colorante azul, los portaobjetos, la gradilla y el frasco lavador. Para la observación posterior utilicé el microscopio óptico.
 - **Imagen del alumnado:** Fotografía propia tomada durante la práctica.
 
-![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/89da43cd-93d7-4843-b09f-494444d58887" />
+![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/P04_01_materiales.jpg)
 
 *Figura 1. Materiales y equipos previstos para la práctica; indica qué se utilizó realmente.*
 
@@ -162,7 +162,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** Mi extensión sanguínea identificada como P03 A antes de comenzar la tinción. Se observa el frotis seco con su coloración natural.
 - **Imagen del alumnado:** Fotografía propia de la extensión sanguínea.
 
-![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../assets/P04/<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/d3f39e13-b449-46a6-8354-2ec8fadba006" />
+![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../assets/P04/P04_02_extension_previa.jpg)
 
 *Figura 2. Extensión sanguínea seca de P03, antes de iniciar la tinción.*
 
@@ -173,8 +173,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** Inmersión del portaobjetos en la solución nº 2, correspondiente a la eosina. Esta solución permite teñir de rosado determinados componentes celulares.
 - **Imagen del alumnado:** Fotografía propia tomada durante la tinción.
 
-![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a12e589b-b68f-4ed5-ba19-47ca7a90ee85" />
-
+![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/P04_03_inmersion_colorante.jpg)
 
 *Figura 3. Inmersión del frotis en la solución indicada; identifica el colorante y la modalidad.*
 
@@ -185,7 +184,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** Resultado final de mi extensión sanguínea después de realizar la tinción. Se aprecia una coloración violácea en la zona donde se encuentra la extensión.
 - **Imagen del alumnado:** Fotografía propia del resultado de mi tinción.
 
-![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/<img width="1600" height="1333" alt="image" src="https://github.com/user-attachments/assets/7dec6428-221f-43a9-9193-7a332cb3c9b7" />
+![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/P04_04_extension_tenida.jpg)
 
 *Figura 4. Aspecto general de la extensión teñida tras el secado.*
 
@@ -196,7 +195,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** El eritrocito se reconoce por su forma redondeada, su color rosado, la ausencia de núcleo y la zona central más clara.
 - **Imagen del alumnado:** Imagen adjunta.
 
-![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/988c2d6e-150c-4434-9527-6e95f3371238" />
+![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_05_eritrocito.jpg)
 
 *Figura 5. Eritrocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -207,7 +206,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** El neutrófilo se diferencia por su núcleo dividido en varios lóbulos y su citoplasma con gránulos finos.
 - **Imagen del alumnado:** Imagen adjunta.
 
-![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e8077e1d-cd6e-49f5-94bb-4b4afdd48173" />
+![Neutrófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_06_neutrofilo.jpg)
 
 
 *Figura 6. Neutrófilo en la extensión observada; identifica el origen de la microfotografía.*
@@ -219,7 +218,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** El basófilo se caracteriza por tener gránulos de color azul oscuro o violeta que pueden dificultar la visualización del núcleo.
 - **Imagen del alumnado:** Imagen adjunta.
 
-![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8213962c-47f8-4df7-9f02-73b9d5acb828" />
+![Basófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_07_basofilo.jpg)
 
 *Figura 7. Basófilo en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -229,8 +228,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.
 - **Pie de foto:** El eosinófilo se reconoce por su núcleo normalmente bilobulado y sus gránulos de color rojizo o anaranjado.
 - **Imagen del alumnado:** Imagen adjunta.
-
-![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1297" height="1600" alt="image" src="https://github.com/user-attachments/assets/261c7a56-5347-4040-bece-193b97588081" />
+![Eosinófilo observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_08_eosinofilo.jpg)
 
 
 *Figura 8. Eosinófilo en la extensión observada; identifica el origen de la microfotografía.*
@@ -242,8 +240,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** El monocito se caracteriza por su tamaño, su núcleo con forma arriñonada o irregular y su citoplasma abundante de color gris azulado.
 - **Imagen del alumnado:** Imagen adjunta.
 
-![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f477700a-66dd-4ab0-ba3f-153d8eb50c1d" />
-)
+![Monocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_09_monocito.jpg)
 
 *Figura 9. Monocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -254,7 +251,7 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 - **Pie de foto:** El linfocito se reconoce por su núcleo redondeado, que ocupa gran parte de la célula, y por la pequeña cantidad de citoplasma que suele presentar.
 - **Imagen del alumnado:** Imagen adjunta.
 
-![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/60f87e63-7d05-4f83-b80b-4db6709cee9b" />
+![Linfocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_10_linfocito.jpg)
 
 *Figura 10. Linfocito en la extensión observada; identifica el origen de la microfotografía.*
 
