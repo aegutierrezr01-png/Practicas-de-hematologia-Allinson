@@ -156,9 +156,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
 - **Pie de foto:** Materiales que preparamos antes de comenzar la práctica: microscopio, cámara de Neubauer, micropipetas, puntas, tubos y gradilla. Utilizamos una muestra de sangre con EDTA procedente del Banco de Sangre.
 - **Imagen del alumnado:** Fotografía propia tomada durante la práctica en grupo.
-
-![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/71c528bf-ddb5-440f-875b-b9e67f4a6a89" />
-
+![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/P08_01_preparacion.jpg)
 
 ### Imagen 2 — Preparación de la dilución
 
@@ -167,8 +165,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Preparación de la dilución 1:200 de la muestra de sangre con EDTA del Banco de Sangre. Utilizamos una micropipeta para preparar la mezcla de sangre y diluyente.
 - **Imagen del alumnado:** Fotografía propia tomada durante la práctica en grupo.
 
-![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/<img width="1141" height="1600" alt="image" src="https://github.com/user-attachments/assets/ecec974c-d2d0-4a02-bc4a-268109e94f52" />
-
+![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/P08_02_dilucion.jpg)
 
 ### Imagen 3 — Carga de la cámara
 
@@ -177,7 +174,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Carga de la cámara de Neubauer con la sangre diluida utilizando una micropipeta. La muestra entra por capilaridad entre la cámara y el cubreobjetos. En la fotografía no se aprecian burbujas grandes ni rebose.
 - **Imagen del alumnado:** Fotografía propia tomada durante la práctica en grupo.
 
-![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/<img width="1117" height="1600" alt="image" src="https://github.com/user-attachments/assets/046b498d-c7c7-49cd-a7b7-5af3941556a8" />
+![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/P08_03_carga_camara.jpg)
 
 ### Imagen 4 — Cuadrante 1
 
@@ -186,8 +183,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Observación de los hematíes del cuadrante 1 de la cámara de Neubauer. Se distinguen las células y las líneas de la retícula. El recuento fotográfico es de aproximadamente 30 hematíes en el cuadrado tomado como referencia.
 - **Imagen del alumnado:** Fotografía propia tomada al microscopio durante la práctica.
 
-![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b9236046-2dae-45f1-86df-d59a2b938d72" />
-
+![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/P08_04_cuadrante_1.jpg)
 
 ### Imagen 5 — Cuadrante 2
 
@@ -196,7 +192,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Observación de los hematíes del cuadrante 2. Se aprecian las células distribuidas por los cuadrados de la retícula y el puntero del microscopio. El recuento fotográfico aproximado es de 28 hematíes.
 - **Imagen del alumnado:** Fotografía propia tomada al microscopio durante la práctica.
 
-![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e0ae84b3-7511-4cfa-874e-39490b9e6fb7" />
+![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05_cuadrante_2.jpg)
 
 ### Imagen 6 — Cuadrante 3
 
@@ -205,7 +201,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Observación de los hematíes del cuadrante 3. Se distinguen células aisladas y otras más próximas entre sí. El recuento fotográfico aproximado es de 25 hematíes.
 - **Imagen del alumnado:** Fotografía propia tomada al microscopio durante la práctica.
 
-![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e8bfc386-2b20-4bce-98f1-fc7085b0a841" />
+![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/P08_06_cuadrante_3.jpg)
 
 ### Imagen 7 — Cuadrante 4
 
@@ -214,8 +210,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Observación de los hematíes del cuadrante 4. Se pueden distinguir los hematíes repartidos por la retícula, aunque algunas líneas se ven con menos claridad. El recuento fotográfico aproximado es de 30 hematíes.
 - **Imagen del alumnado:** Fotografía propia tomada al microscopio durante la práctica.
 
-![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4d7c56a7-a1ff-4844-bf6d-7784a8e0e3f9" />
-
+![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/P08_07_cuadrante_4.jpg)
 
 ### Imagen 8 — Cuadrante 5
 
@@ -224,7 +219,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Pie de foto:** Observación de los hematíes del cuadrante 5. Se distinguen las células sobre la retícula de la cámara. El recuento fotográfico aproximado es de 15 hematíes.
 - **Imagen del alumnado:** Fotografía propia tomada al microscopio durante la práctica.
 
-![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/78dab377-e271-4201-9699-b3aaaad104cf" />
+![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/P08_08_cuadrante_5.jpg)
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
