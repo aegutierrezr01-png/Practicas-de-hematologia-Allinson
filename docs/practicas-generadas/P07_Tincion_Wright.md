@@ -153,7 +153,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Materiales preparados antes de comenzar la práctica. Se observa el colorante de Wright, los recipientes, el puente de tinción, el cristalizador, la micropipeta y los portaobjetos. El microscopio se utilizó posteriormente y no aparece en esta imagen.
 - **Imagen del alumnado:** Fotografía propia tomada durante la práctica.
 
-![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/70b7a5e5-4408-4387-86b7-cce7e600843d" />
+![Materiales y equipos preparados para la tinción de Wright.](../assets/P07/P07_01_materiales.jpg)
 
 *Figura 1. Materiales y equipos previstos; indica cuáles se utilizaron realmente.*
 
@@ -164,7 +164,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Extensión realizada con mi propia sangre capilar sobre un portaobjetos antes de aplicar el colorante de Wright.
 - **Imagen del alumnado:** Fotografía propia de mi extensión sanguínea.
 
-![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/88baf105-3f6d-46b2-90cc-4126ab833eea" />
+![Extensión sanguínea seca antes de aplicar la tinción de Wright.](../assets/P07/P07_02_extension_previa.jpg)
 
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
 
@@ -175,7 +175,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Aplicación del colorante de Wright con una pipeta Pasteur, cubriendo la extensión sanguínea durante la primera fase de la tinción.
 - **Imagen del alumnado:** Fotografía propia tomada durante mi tinción individual.
 
-![Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.](../assets/P07/<img width="1073" height="1600" alt="image" src="https://github.com/user-attachments/assets/99906b2f-baac-4921-8d41-2f9a066361e7" />
+
+![Extensión cubierta con colorante de Wright durante la primera fase indicada por el fabricante.](../assets/P07/P07_03_primera_fase.jpg)
 
 *Figura 3. Primera fase de la tinción; identifica el método y la modalidad de la imagen.*
 
@@ -186,7 +187,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Aplicación de la mezcla de Wright y tampón sobre mi extensión sanguínea, utilizando una pipeta Pasteur y el puente de tinción.
 - **Imagen del alumnado:** Fotografía propia tomada durante la realización individual de la tinción.
 
-![Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.](../assets/P07/<img width="1035" height="1600" alt="image" src="https://github.com/user-attachments/assets/dfaa6237-a95b-4e7a-886e-7158c4d522be" />
+![Mezcla de Wright y tampón aplicada sobre la extensión sanguínea.](../assets/P07/P07_04_mezcla_colorante_tampon.jpg)
+
 
 *Figura 4. Aplicación de la mezcla; identifica las condiciones seguidas y el origen de la imagen.*
 
@@ -197,7 +199,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Resultado final de mi extensión de sangre capilar después de realizar la tinción de Wright. Se aprecia una coloración rosada con tonalidades violetas.
 - **Imagen del alumnado:** Fotografía propia del resultado de mi tinción.
 
-![Extensión sanguínea seca después de completar la tinción de Wright.](../assets/P07/<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/c5953714-9348-48ee-9ec4-a26e9e93084c" />
+![Extensión sanguínea seca después de completar la tinción de Wright.](../assets/P07/P07_05_extension_tenida.jpg)
 
 *Figura 5. Aspecto general de la extensión teñida tras el secado.*
 
@@ -208,8 +210,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Eritrocitos identificados durante la observación microscópica de mi extensión sanguínea teñida con Wright.
 - **Imagen del alumnado:** Microfotografía de la práctica.
 
-![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/851cd0ff-a7c8-4e96-8360-f322d80880af" />
-
+![Eritrocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_06_eritrocito.jpg)
 
 *Figura 6. Eritrocito en la extensión observada; identifica el origen de la microfotografía.*
 
@@ -220,8 +221,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Neutrófilo identificado durante la observación de la extensión teñida con Wright. Para reconocerlo me fijé en las características del núcleo y del citoplasma. El núcleo segmentado es uno de sus rasgos característicos.
 - **Imagen del alumnado:** Microfotografía de la práctica.
 
-![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/84dc9604-c570-4d7c-9487-11a4d2469c91" />
-
+![Neutrófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_07_neutrofilo.jpg)
 
 *Figura 7. Neutrófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -232,7 +232,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Eosinófilo identificado durante la observación microscópica. Sus características principales son el núcleo bilobulado y los gránulos de color anaranjado o rojizo.
 - **Imagen del alumnado:** Microfotografía de la práctica.
 
-![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2290483b-b6b4-4afe-a659-e21ef87d95ae" />
+![Eosinófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_08_eosinofilo.jpg)
 
 *Figura 8. Eosinófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -243,7 +243,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Basófilo identificado durante la observación microscópica de la extensión teñida. Se caracteriza por presentar gránulos de color violeta oscuro que pueden dificultar la visualización del núcleo.
 - **Imagen del alumnado:** Microfotografía de la práctica.
 
-![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b615e361-c633-411e-bef9-254b1acad190" />
+![Basófilo observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_09_basofilo.jpg)
 
 *Figura 9. Basófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -253,9 +253,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Texto alternativo:** Monocito observado en una extensión sanguínea teñida con Wright.
 - **Pie de foto:** Monocito identificado durante la observación microscópica. Para diferenciarlo tuve en cuenta su tamaño, la forma del núcleo y la cantidad de citoplasma. Su núcleo suele presentar forma arriñonada y su citoplasma una tonalidad gris azulada.
 - **Imagen del alumnado:** Microfotografía de la práctica.
-
-![Monocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/fa5028ac-93df-469a-a522-a4af533cf507" />
-
+![Monocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_10_monocito.jpg)
 
 *Figura 10. Monocito observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -266,7 +264,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Linfocito identificado durante la observación de la extensión sanguínea. Sus rasgos característicos son el núcleo redondeado de color violeta y el citoplasma de tonalidad azulada.
 - **Imagen del alumnado:** Microfotografía de la práctica.
 
-![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/533ad58b-068f-4839-b8d6-67c308ef66d8" />
+![Linfocito observado en una extensión sanguínea teñida con Wright.](../assets/P07/P07_11_linfocito.jpg)
 
 *Figura 11. Linfocito observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -277,7 +275,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Plaqueta identificada durante la observación microscópica. Las plaquetas son fragmentos celulares de pequeño tamaño que presentan una coloración violácea y se diferencian de los eritrocitos por su tamaño y aspecto.
 - **Imagen del alumnado:** Microfotografía de la práctica.
 
-![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/7afb85e8-abee-4e7f-9932-35416492ae76" />
+![Plaqueta observada en una extensión sanguínea teñida con Wright.](../assets/P07/P07_12_plaqueta.jpg)
 
 *Figura 12. Plaqueta observada; identifica su procedencia y modalidad, sin formular diagnósticos.*
 
@@ -288,7 +286,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Pie de foto:** Eliminación de los restos del colorante de Wright en el recipiente destinado a residuos químicos del laboratorio, utilizando guantes durante su manipulación.
 - **Imagen del alumnado:** Fotografía propia tomada al finalizar la práctica.
 
-![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/<img width="1274" height="734" alt="image" src="https://github.com/user-attachments/assets/75b0c14a-b8dc-40c9-9b46-fa86621afdfc" />
+![Recipiente para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P07/P07_13_gestion_residuos.jpg)
 
 *Figura 13. Gestión de residuos de colorantes; identifica la modalidad y evita mostrar etiquetas con datos personales.*
 
