@@ -145,7 +145,7 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | He elegido el caso A. Los resultados obtenidos son VCM = 77,8 fL; HCM = 22,2 pg; CHCM = 285,7 g/L y RDW-CV = 19,0 %. |
-| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
+| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Utilicé una calculadora para realizar los cálculos.  |
 | Características del producto o resultado final | Los resultados presentan un patrón microcítico e hipocrómico, con un RDW-CV elevado. Estos datos permiten orientar el estudio, pero no determinar la causa de la alteración. |
 
 ### Caso A
